@@ -1,0 +1,68 @@
+{
+  "suite": "emulator-clickthrough",
+  "device": "emulator-5554",
+  "package": "cn.swupl.campusagent",
+  "pidof": "11781",
+  "fatal_lines": 0,
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "tests": [
+    {
+      "name": "模拟器真点 ① 今日推送默认可见",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ① 键盘弹起后推送卡已收起",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ① 键盘收起后推送卡恢复",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑥ 切到今日页正常渲染",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑥ 切到资料库页正常渲染",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑥ 切回小獬页正常渲染",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ④ 今日页显示第 18 周",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ④ 今日无课诚实提示",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ④ 本周视图已渲染",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ④ 本周视图显示「本周无课」",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ② 出现学分总览/成绩明细两个标签",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ② 点成绩明细直达成绩列表",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑤ 「改用粘贴文字」入口已删除",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑤ 选择文件按钮在位",
+      "status": "passed"
+    }
+  ]
+}

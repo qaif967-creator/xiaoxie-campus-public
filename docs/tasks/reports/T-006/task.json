@@ -1,0 +1,23 @@
+{
+  "tests": [
+    {
+      "name": "本地 17 张基线表与 app/schema.sql 严格相等",
+      "status": "passed"
+    },
+    {
+      "name": "个人表全部带 student_id 外键",
+      "status": "passed"
+    },
+    {
+      "name": "9 个 tool_names 白名单集合与 manifest 完全相等",
+      "status": "passed"
+    },
+    {
+      "name": "只读执行器拒绝非 SELECT 语句",
+      "status": "passed"
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+}

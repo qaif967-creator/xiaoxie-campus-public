@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "公文纸色板与旧网页版 app.css 一致且几乎无圆角",
+      "status": "passed"
+    },
+    {
+      "name": "三页 Tab 显示名为助手/今日/资料库且默认首页为助手",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器量取三页公文纸视觉：冷灰底藏青主色朱砂细线无大圆角",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

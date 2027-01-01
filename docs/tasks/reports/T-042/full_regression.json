@@ -1,0 +1,118 @@
+{
+  "tests": [
+    {
+      "name": "legacy-api-check-1",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-2",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-3",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-4",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-5",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-6",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-7",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-8",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-9",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-10",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-11",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-12",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-13",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-14",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-15",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-16",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-17",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-18",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-19",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-20",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-21",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-22",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-23",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-24",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-25",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-26",
+      "status": "passed"
+    },
+    {
+      "name": "legacy-api-check-27",
+      "status": "passed"
+    }
+  ],
+  "passed": 27,
+  "failed": 0,
+  "total": 27,
+  "sha256_before": "256222e21d15f1c4096f81997b0dae368eace8d53c786b33137a0937517d93b7",
+  "sha256_after": "256222e21d15f1c4096f81997b0dae368eace8d53c786b33137a0937517d93b7",
+  "db_restored": true
+}

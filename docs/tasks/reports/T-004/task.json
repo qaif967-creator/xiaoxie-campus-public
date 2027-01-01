@@ -1,0 +1,39 @@
+{
+  "tests": [
+    {
+      "name": "同 seed 同消息签名确定性一致（rollback-adapters 重签依赖该性质）",
+      "status": "passed"
+    },
+    {
+      "name": "RFC 8032 三组官方测试向量签名验签",
+      "status": "passed"
+    },
+    {
+      "name": "篡改 1 字节签名必失败",
+      "status": "passed"
+    },
+    {
+      "name": "适配包哈希不符拒载",
+      "status": "passed"
+    },
+    {
+      "name": "modules_spec 白名单校验与 bundle_js 静态扫描 15 条规则",
+      "status": "passed"
+    },
+    {
+      "name": "管理员令牌与非管理员 401/403 隔离",
+      "status": "passed"
+    },
+    {
+      "name": "文档数低于 RISK-20 整包拒绝",
+      "status": "passed"
+    },
+    {
+      "name": "公开库版本号递增与 since_version 增量 diff",
+      "status": "passed"
+    }
+  ],
+  "passed": 8,
+  "failed": 0,
+  "total": 8
+}

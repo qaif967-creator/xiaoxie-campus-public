@@ -1,0 +1,27 @@
+{
+  "tests": [
+    {
+      "name": "parseOriginalChoiceQuestions 识别题库 A/B/C/D 原题并原题直出不拆碎",
+      "status": "passed"
+    },
+    {
+      "name": "makeChoiceQuiz 为讲义考点生成 4 个不重复选项",
+      "status": "passed"
+    },
+    {
+      "name": "buildReadonlyEmptyRoomsFetchScript 先拉取索引页探测参数并按 zcd 与 5 大节批量回传",
+      "status": "passed"
+    },
+    {
+      "name": "buildProactiveBriefing 的新消息携带正文摘要且 prompt 包含摘要",
+      "status": "passed"
+    },
+    {
+      "name": "v2.1.0：通知正文展开、今日页去重、成绩滑选无全部、学习资料列表与选择题秒判",
+      "status": "passed"
+    }
+  ],
+  "passed": 5,
+  "failed": 0,
+  "total": 5
+}

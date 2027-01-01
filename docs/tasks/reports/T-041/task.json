@@ -1,0 +1,31 @@
+{
+  "tests": [
+    {
+      "name": "official_vectors.json 体积 < 500 KB、维度 96 且覆盖全部 664 条官方条款",
+      "status": "passed"
+    },
+    {
+      "name": "西政口语化查询通过向量 + 同义词 BM25 混合检索高准确率命中 Top-3",
+      "status": "passed"
+    },
+    {
+      "name": "在线 /embeddings 不支持或异常时静默降级并缓存，不抛错不影响检索结果",
+      "status": "passed"
+    },
+    {
+      "name": "buildRichSystemPrompt 通过向量混合检索注入官方条文且不含学习资料片段",
+      "status": "passed"
+    },
+    {
+      "name": "源码守卫：已彻底移除学习资料 3 个页面、路由、上传按钮与 AI 引用",
+      "status": "passed"
+    },
+    {
+      "name": "v2.5.0：聚焦校园教务（无学习资料入口与回形针）+ 资料库顶部口语向量混合检索",
+      "status": "passed"
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "total": 6
+}

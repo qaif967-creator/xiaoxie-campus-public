@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "重复重排后已排通知 ID 集合完全一致",
+      "status": "passed"
+    },
+    {
+      "name": "时间窗口三临界毫秒点状态判定正确",
+      "status": "passed"
+    },
+    {
+      "name": "B 组官方页面自动 POST 数为 0",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

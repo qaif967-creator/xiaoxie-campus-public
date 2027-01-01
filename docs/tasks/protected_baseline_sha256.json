@@ -1,0 +1,32 @@
+{
+  "recorded_at": 1798390413807,
+  "prd_version": "1.0.0",
+  "count": 25,
+  "sha256": {
+    "app/api.py": "9995cba733be734231eaa27c7594fde7ead52f58f815f4269fdf43aa0d5433d2",
+    "app/agent.py": "46e536ef9295fcb875c0e1a2f9c30d59931dca08c19336c1e67dbc41d871bfbe",
+    "app/analysis.py": "2eba4603d27131147a70f0d0b292079ba5f54672a0615c2b5940b9375ab4aceb",
+    "app/kb.py": "3115f4cdbe2d77538a9a0d95b2b54476a2ab94cb8b81c9442f500bcd6100c91b",
+    "app/db.py": "5c338788d81f15feb832f75f97be567177ba2d222305ed0fedc98a2395186a0b",
+    "app/schema.sql": "c918b38c85cdad1c82c7194ff8362840092d26a703f4c43660998c49a6d9fb8b",
+    "app/bootstrap.py": "b57c302aa6aab5c9fa07f6c6276d756fc02e58b70a1ecc5ebe89956bca6a8f3d",
+    "app/config.py": "bfc783a59216f64f5d5dedf6eed24b33d7faf5e6cac19409358c13b9fa700a27",
+    "app/seeding.py": "43177479aa5bcaecb9a11532ff9c7a7ae9d7331d58bd327c33fbae190e8a3637",
+    "app/weeks.py": "3fef2cd1d069dc225e607c056d5da4f149306d5547d8660b7e4781d6dff46331",
+    "app/static/index.html": "55d359ade0a05342b92c8dbd3e2f45ebcc6f2bbe36aa0acbda4b41f816e7701b",
+    "app/static/app.js": "310a6f780a1a0a042ee8e61bf183d0f7e02a7f35c029c2e6a49f8c68626361d6",
+    "app/static/app.css": "74f70808d8ac3f31c7485193020509c251e4394619ad7d2862aa182647b418c2",
+    "run.py": "ec3af15d2aba8aed819dffece4d3005b2a050aae1bea26d63b610bf17a8d5b73",
+    "requirements.txt": "fce71a30f1ec58149908c38d27ba204bf7a27b9bd4394ef2c947edfcd1ae6698",
+    "tools/import_jwxt_raw.py": "d2b7855afb61c090e316fe25e07da6c7d65c066ef1e496f58d5fa0d5959de87e",
+    "tools/fetch_jwc_docs.py": "1d50483713e265258bda0d67f7c128b13273ad01bb100b8aed34238dd1ded7c3",
+    "tools/session_browser.py": "8d85aeb6f42c80decfcaefa752a6910c19e0d8b9bd26679ff08a6ea8f17f10c9",
+    "tools/session_cdp.py": "3ef8c6ac8c54c414641882c9fce78085ad8b0cb3699482e1fd89851616d7e24b",
+    "tests/test_core.py": "65cbb7d5cf09fafc430b35f09ccfee3f63e1978417397d133ec89a042c7be834",
+    "tests/test_api.py": "d7adcf784e1064eb3d54f6b03bb8b8ed751bcb30a8557a8529e0c445d6617a4d",
+    "docs/01-数据接入可行性报告.md": "82ba6a3da73fb43e749f9b17a991e9763b9d3dc42e14be1588f009f6f60ee5ae",
+    "docs/02-MVP技术方案.md": "a20544495969b0c88d2c601a032914ab80983cbf33c08e19fb2326906d23c7ef",
+    "docs/03-数据模型与目录.md": "7eda5653dfeec80eb495b5b9c0f0dbfdd6e4ce7cc3c0745ab22b15bda1e0ae6b",
+    "docs/planning/2026-12-27-gemini-agent-first模块规划.md": "20af762a457137629884b6c076f895980127c6e79dde54ba3610c0beb31ca18e"
+  }
+}

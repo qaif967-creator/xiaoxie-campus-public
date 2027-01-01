@@ -1,0 +1,23 @@
+{
+  "tests": [
+    {
+      "name": "真浏览器量取三 Tab 与键盘序列几何可见可点击",
+      "status": "passed"
+    },
+    {
+      "name": "断网到超时到恢复完整状态序列通过",
+      "status": "passed"
+    },
+    {
+      "name": "PRD 与任务账本全量校验输出 RESULT PASS",
+      "status": "passed"
+    },
+    {
+      "name": "所有 16 模块域与 9 工具均有真实测试覆盖",
+      "status": "passed"
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+}

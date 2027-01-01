@@ -1,0 +1,13 @@
+{
+  "name": "Campus Agent · 西政学业助理",
+  "short_name": "Campus Agent",
+  "description": "把课表、成绩、学分、毕业要求和学校制度放在一个手机页面里。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F4F1",
+  "theme_color": "#1E3A5F",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

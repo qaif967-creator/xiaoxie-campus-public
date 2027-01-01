@@ -1,0 +1,47 @@
+{
+  "tests": [
+    {
+      "name": "diffGrades 与 diffTimetable：首次建基线不误报，后续准确识别新成绩与调课",
+      "status": "passed"
+    },
+    {
+      "name": "buildPreClassReminders 按西政标准节次提前 15 分钟生成提醒且剔除过去时间",
+      "status": "passed"
+    },
+    {
+      "name": "getGradesList 默认读取内置 80 条真实成绩基线并按学期倒序排序",
+      "status": "passed"
+    },
+    {
+      "name": "空教室默认 not_imported 不虚构；导入真实快照后按楼号前缀与时段精确过滤",
+      "status": "passed"
+    },
+    {
+      "name": "CAS_LOGIN_URL 指向西政教务真实 SSO 入口 https://njwxt.swupl.edu.cn/sso/zllogin",
+      "status": "passed"
+    },
+    {
+      "name": "upgradeSwuplHttpsUrl 仅把校内 http:// 链接升级为 https://",
+      "status": "passed"
+    },
+    {
+      "name": "isLoginOrAuthUrl 准确识别教务登录页与统一认证页面",
+      "status": "passed"
+    },
+    {
+      "name": "buildSameWindowNavScript 重写 window.open、剥离 target=_blank 并把校内 http 升级为 https",
+      "status": "passed"
+    },
+    {
+      "name": "buildLoggedInDomProbeScript 在存在密码框或登录 URL 时判定 isLoggedIn=false",
+      "status": "passed"
+    },
+    {
+      "name": "v2.0.0：今日/本周课表切换、成绩与学分详情、自习空教室筛选与课前提醒开关",
+      "status": "passed"
+    }
+  ],
+  "passed": 10,
+  "failed": 0,
+  "total": 10
+}

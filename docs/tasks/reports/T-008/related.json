@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "单行 stdout JSON 契约字段齐全",
+      "status": "passed"
+    },
+    {
+      "name": "运行前后 data/campus.db SHA-256 完全一致",
+      "status": "passed"
+    },
+    {
+      "name": "隔离执行 27 项旧接口检查且退出码 0",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

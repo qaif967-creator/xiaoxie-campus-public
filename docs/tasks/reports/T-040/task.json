@@ -1,0 +1,35 @@
+{
+  "tests": [
+    {
+      "name": "isSessionInWeek 与 getTodayOverview 在第 18 周过滤 1-17 周已结课课程",
+      "status": "passed"
+    },
+    {
+      "name": "parseOriginalChoiceQuestions 与 gradeChoiceQuiz 支持多选题（ABC / 漏选 / 错选 / 全对）",
+      "status": "passed"
+    },
+    {
+      "name": "cleanExtractedLines 清洗 PPT 符号、版权页脚、邮箱电话与目录页",
+      "status": "passed"
+    },
+    {
+      "name": "parseZipCentralDirectory 仅提取文字 XML 条目并跳过 ppt/media 图片",
+      "status": "passed"
+    },
+    {
+      "name": "buildReadonlyEmptyRoomsFetchScript 提取全校区 xqh_id 并拉取周一至周日，动态楼名可查",
+      "status": "passed"
+    },
+    {
+      "name": "createMemoryStudyStore.getDocDetail 返回分页标注的清洗后原文",
+      "status": "passed"
+    },
+    {
+      "name": "v2.2.0：首页去新消息、通知回今日看原文、资料库横滑与原文页、多选题提交判分",
+      "status": "passed"
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "total": 7
+}

@@ -1,0 +1,15 @@
+{
+  "tests": [
+    {
+      "name": "BYO Key 只存 SecureStore 不进 SQLite 与云端",
+      "status": "passed"
+    },
+    {
+      "name": "探活失败保留旧配置且直连只发用户网关",
+      "status": "passed"
+    }
+  ],
+  "passed": 2,
+  "failed": 0,
+  "total": 2
+}

@@ -1,0 +1,2692 @@
+{
+  "source": "app/analysis.py golden benchmark (synthetic + anonymized local schema)",
+  "student": {
+    "id": 1,
+    "student_no": "TEST_0001",
+    "name": "基准学生",
+    "college": "法学院",
+    "major": "法学",
+    "grade": 2023,
+    "class_name": "法学2301",
+    "campus": "渝北",
+    "enroll_year": 2023,
+    "expected_grad_year": 2027,
+    "is_demo": 0
+  },
+  "tables": {
+    "students": [
+      {
+        "id": 1,
+        "student_no": "TEST_0001",
+        "name": "基准学生",
+        "college": "法学院",
+        "major": "法学",
+        "grade": 2023,
+        "class_name": "法学2301",
+        "campus": "渝北",
+        "enroll_year": 2023,
+        "expected_grad_year": 2027,
+        "is_demo": 0
+      }
+    ],
+    "terms": [
+      {
+        "term": "2026-2027-1",
+        "label": "2026-2027学年第一学期",
+        "start_date": "2026-09-07",
+        "weeks": 20
+      },
+      {
+        "term": "2026-2027-2",
+        "label": "2026-2027学年第二学期",
+        "start_date": "2027-02-22",
+        "weeks": 20
+      }
+    ],
+    "courses": [
+      {
+        "id": 10,
+        "student_id": 1,
+        "term": "2026-2027-1",
+        "code": "0113510001",
+        "name": "高等数学",
+        "teacher": "张老师",
+        "credits": 4.0,
+        "category": "必修",
+        "module": "公共必修"
+      },
+      {
+        "id": 11,
+        "student_id": 1,
+        "term": "2026-2027-1",
+        "code": "0113510002",
+        "name": "大学英语",
+        "teacher": "李老师",
+        "credits": 2.0,
+        "category": "必修",
+        "module": "公共必修"
+      },
+      {
+        "id": 12,
+        "student_id": 1,
+        "term": "2026-2027-1",
+        "code": null,
+        "name": "形势与政策",
+        "teacher": "王老师",
+        "credits": 0.25,
+        "category": "必修",
+        "module": "公共必修"
+      }
+    ],
+    "sessions": [
+      {
+        "id": 100,
+        "course_id": 10,
+        "weekday": 1,
+        "period_start": 1,
+        "period_end": 2,
+        "weeks": "1-16(单)",
+        "room": "A101",
+        "campus": "渝北"
+      },
+      {
+        "id": 101,
+        "course_id": 10,
+        "weekday": 3,
+        "period_start": 3,
+        "period_end": 4,
+        "weeks": "1-16",
+        "room": "A101",
+        "campus": "渝北"
+      },
+      {
+        "id": 102,
+        "course_id": 11,
+        "weekday": 2,
+        "period_start": 1,
+        "period_end": 2,
+        "weeks": "1-8,10-16",
+        "room": "B202",
+        "campus": "渝北"
+      },
+      {
+        "id": 103,
+        "course_id": 12,
+        "weekday": 5,
+        "period_start": 7,
+        "period_end": 8,
+        "weeks": "1-8(双)",
+        "room": "C303",
+        "campus": "渝北"
+      }
+    ],
+    "grades": [
+      {
+        "id": 1,
+        "student_id": 1,
+        "term": "2025-2026-1",
+        "code": "0113510001",
+        "name": "高等数学",
+        "credits": 4.0,
+        "module": "公共必修",
+        "score": 50.0,
+        "score_text": null,
+        "gpa": null,
+        "is_passed": 0,
+        "exam_type": "初修",
+        "source": "jwxt"
+      },
+      {
+        "id": 2,
+        "student_id": 1,
+        "term": "2025-2026-2",
+        "code": "0113510001",
+        "name": "高等数学",
+        "credits": 4.0,
+        "module": "公共必修",
+        "score": 88.0,
+        "score_text": null,
+        "gpa": null,
+        "is_passed": 1,
+        "exam_type": "重修",
+        "source": "jwxt"
+      },
+      {
+        "id": 3,
+        "student_id": 1,
+        "term": "2026-2027-1",
+        "code": "0113510002",
+        "name": "大学英语",
+        "credits": 2.0,
+        "module": "公共必修",
+        "score": 92.0,
+        "score_text": null,
+        "gpa": null,
+        "is_passed": 1,
+        "exam_type": "初修",
+        "source": "jwxt"
+      },
+      {
+        "id": 4,
+        "student_id": 1,
+        "term": "2026-2027-1",
+        "code": null,
+        "name": "形势与政策",
+        "credits": 0.25,
+        "module": "公共必修",
+        "score": null,
+        "score_text": "合格",
+        "gpa": null,
+        "is_passed": 1,
+        "exam_type": "考查",
+        "source": "jwxt"
+      },
+      {
+        "id": 5,
+        "student_id": 1,
+        "term": "2026-2027-1",
+        "code": "0113510003",
+        "name": "法理学",
+        "credits": 3.0,
+        "module": "专业必修",
+        "score": null,
+        "score_text": "  ",
+        "gpa": null,
+        "is_passed": 1,
+        "exam_type": "初修",
+        "source": "jwxt"
+      },
+      {
+        "id": 6,
+        "student_id": 1,
+        "term": "2025-2026-1",
+        "code": "0113510004",
+        "name": "宪法学",
+        "credits": 3.0,
+        "module": "专业必修",
+        "score": 45.0,
+        "score_text": null,
+        "gpa": null,
+        "is_passed": 0,
+        "exam_type": "初修",
+        "source": "jwxt"
+      }
+    ],
+    "grad_requirements": [
+      {
+        "id": 1,
+        "grade": 2023,
+        "major": "法学",
+        "module": "公共必修",
+        "required_credits": 30.0,
+        "note": null,
+        "doc_id": null,
+        "is_demo": 0
+      },
+      {
+        "id": 2,
+        "grade": 2023,
+        "major": "法学",
+        "module": "专业必修",
+        "required_credits": 40.0,
+        "note": null,
+        "doc_id": null,
+        "is_demo": 0
+      },
+      {
+        "id": 3,
+        "grade": 2023,
+        "major": "法学",
+        "module": "专业选修",
+        "required_credits": 20.0,
+        "note": null,
+        "doc_id": null,
+        "is_demo": 0
+      },
+      {
+        "id": 4,
+        "grade": 2023,
+        "major": "法学",
+        "module": "通识选修",
+        "required_credits": 10.0,
+        "note": null,
+        "doc_id": null,
+        "is_demo": 0
+      },
+      {
+        "id": 5,
+        "grade": 2023,
+        "major": "法学",
+        "module": "实践环节",
+        "required_credits": 15.0,
+        "note": null,
+        "doc_id": null,
+        "is_demo": 0
+      }
+    ],
+    "plan_courses": [
+      {
+        "id": 1,
+        "student_id": 1,
+        "module": "公共必修",
+        "code": "0113510001",
+        "name": "高等数学",
+        "credits": 4.0,
+        "status": "已修",
+        "score": "88",
+        "gpa": "3.7",
+        "suggested_year": "2025-2026-2",
+        "source": "jwxt"
+      },
+      {
+        "id": 2,
+        "student_id": 1,
+        "module": "公共必修",
+        "code": "0113510002",
+        "name": "大学英语",
+        "credits": 2.0,
+        "status": "已修",
+        "score": "92",
+        "gpa": "4.0",
+        "suggested_year": "2026-2027-1",
+        "source": "jwxt"
+      },
+      {
+        "id": 3,
+        "student_id": 1,
+        "module": "专业必修",
+        "code": "0113510003",
+        "name": "法理学",
+        "credits": 3.0,
+        "status": "在修",
+        "score": null,
+        "gpa": null,
+        "suggested_year": "2026-2027-1",
+        "source": "jwxt"
+      },
+      {
+        "id": 4,
+        "student_id": 1,
+        "module": "专业必修",
+        "code": "0113510004",
+        "name": "宪法学",
+        "credits": 3.0,
+        "status": "未过",
+        "score": "45",
+        "gpa": "0",
+        "suggested_year": "2025-2026-1",
+        "source": "jwxt"
+      },
+      {
+        "id": 5,
+        "student_id": 1,
+        "module": "专业选修",
+        "code": "0113510005",
+        "name": "民法学",
+        "credits": 3.0,
+        "status": "未修",
+        "score": null,
+        "gpa": null,
+        "suggested_year": "2026-2027-2",
+        "source": "jwxt"
+      },
+      {
+        "id": 6,
+        "student_id": 1,
+        "module": "其他课程",
+        "code": null,
+        "name": "创新创业",
+        "credits": 2.0,
+        "status": "已修",
+        "score": "85",
+        "gpa": "3.7",
+        "suggested_year": "2025-2026-1",
+        "source": "jwxt"
+      }
+    ],
+    "student_facts": [
+      {
+        "id": 1,
+        "student_id": 1,
+        "key": "official_gpa",
+        "value": "3.5",
+        "detail": null,
+        "fetched_at": "2026-12-28T10:00:00"
+      },
+      {
+        "id": 2,
+        "student_id": 1,
+        "key": "official_earned:公共必修",
+        "value": "6.0",
+        "detail": null,
+        "fetched_at": "2026-12-28T10:00:00"
+      },
+      {
+        "id": 3,
+        "student_id": 1,
+        "key": "official_earned:专业必修",
+        "value": "0.0",
+        "detail": null,
+        "fetched_at": "2026-12-28T10:00:00"
+      },
+      {
+        "id": 4,
+        "student_id": 1,
+        "key": "plan_courses_total",
+        "value": "6",
+        "detail": null,
+        "fetched_at": "2026-12-28T10:00:00"
+      },
+      {
+        "id": 5,
+        "student_id": 1,
+        "key": "plan_courses_passed",
+        "value": "3",
+        "detail": null,
+        "fetched_at": "2026-12-28T10:00:00"
+      },
+      {
+        "id": 6,
+        "student_id": 1,
+        "key": "xsxy_stat_time",
+        "value": "2026-12-28 09:00",
+        "detail": null,
+        "fetched_at": "2026-12-28T10:00:00"
+      }
+    ],
+    "exams": [
+      {
+        "id": 1,
+        "student_id": 1,
+        "course_name": "高等数学",
+        "exam_at": "2026-12-30T09:00:00",
+        "room": "A101",
+        "seat_no": "15",
+        "kind": "期末",
+        "note": null,
+        "is_demo": 0
+      },
+      {
+        "id": 2,
+        "student_id": 1,
+        "course_name": "大学英语",
+        "exam_at": "2027-01-05T14:00:00",
+        "room": "B202",
+        "seat_no": "22",
+        "kind": "期末",
+        "note": null,
+        "is_demo": 0
+      },
+      {
+        "id": 3,
+        "student_id": 1,
+        "course_name": "已考完科目",
+        "exam_at": "2026-12-20T09:00:00",
+        "room": "C303",
+        "seat_no": "1",
+        "kind": "期末",
+        "note": null,
+        "is_demo": 0
+      }
+    ],
+    "ddl_items": [
+      {
+        "id": 1,
+        "student_id": 1,
+        "title": "提交论文",
+        "due_at": "2026-12-29T12:00:00",
+        "source": "manual",
+        "course": null,
+        "status": "open",
+        "is_demo": 0
+      },
+      {
+        "id": 2,
+        "student_id": 1,
+        "title": "已完成任务",
+        "due_at": "2026-12-25T12:00:00",
+        "source": "manual",
+        "course": null,
+        "status": "done",
+        "is_demo": 0
+      },
+      {
+        "id": 3,
+        "student_id": 1,
+        "title": "过期未完成任务",
+        "due_at": "2026-12-20T12:00:00",
+        "source": "manual",
+        "course": null,
+        "status": "open",
+        "is_demo": 0
+      }
+    ]
+  },
+  "cases": {
+    "gpa_summary": [
+      {
+        "case_id": "gpa_base_01",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "gpa": 2.53,
+          "official_gpa": 3.5,
+          "graded_credits": 9.0,
+          "by_term": [
+            {
+              "term": "2025-2026-1",
+              "gpa": 0.0,
+              "credits": 3.0
+            },
+            {
+              "term": "2025-2026-2",
+              "gpa": 3.7,
+              "credits": 4.0
+            },
+            {
+              "term": "2026-2027-1",
+              "gpa": 4.0,
+              "credits": 2.0
+            }
+          ],
+          "scale": "官方全程 GPA 取自教务「学生学业情况」，绩点分 来自成绩表；下方估算值为去掉重复修读记录后按学分加权的估算，与学校口径可能不同。"
+        }
+      },
+      {
+        "case_id": "gpa_extra_high_02",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "gpa": 2.74,
+          "official_gpa": 3.5,
+          "graded_credits": 10.5,
+          "by_term": [
+            {
+              "term": "2025-2026-1",
+              "gpa": 0.0,
+              "credits": 3.0
+            },
+            {
+              "term": "2025-2026-2",
+              "gpa": 3.7,
+              "credits": 4.0
+            },
+            {
+              "term": "2026-2027-1",
+              "gpa": 4.0,
+              "credits": 3.5
+            }
+          ],
+          "scale": "官方全程 GPA 取自教务「学生学业情况」，绩点分 来自成绩表；下方估算值为去掉重复修读记录后按学分加权的估算，与学校口径可能不同。"
+        },
+        "extra_rows": {
+          "grades": [
+            {
+              "id": 90,
+              "student_id": 1,
+              "term": "2026-2027-1",
+              "code": "X1",
+              "name": "新课高分",
+              "credits": 1.5,
+              "module": "通识选修",
+              "score": 95.0,
+              "score_text": null,
+              "gpa": null,
+              "is_passed": 1,
+              "exam_type": "初修",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "gpa_extra_kaocha_03",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "gpa": 2.53,
+          "official_gpa": 3.5,
+          "graded_credits": 9.0,
+          "by_term": [
+            {
+              "term": "2025-2026-1",
+              "gpa": 0.0,
+              "credits": 3.0
+            },
+            {
+              "term": "2025-2026-2",
+              "gpa": 3.7,
+              "credits": 4.0
+            },
+            {
+              "term": "2026-2027-1",
+              "gpa": 4.0,
+              "credits": 2.0
+            }
+          ],
+          "scale": "官方全程 GPA 取自教务「学生学业情况」，绩点分 来自成绩表；下方估算值为去掉重复修读记录后按学分加权的估算，与学校口径可能不同。"
+        },
+        "extra_rows": {
+          "grades": [
+            {
+              "id": 91,
+              "student_id": 1,
+              "term": "2026-2027-1",
+              "code": "X2",
+              "name": "考查课",
+              "credits": 2.0,
+              "module": "公共必修",
+              "score": 70.0,
+              "score_text": null,
+              "gpa": null,
+              "is_passed": 1,
+              "exam_type": "考查",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "gpa_no_official_04",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "gpa": 2.53,
+          "official_gpa": null,
+          "graded_credits": 9.0,
+          "by_term": [
+            {
+              "term": "2025-2026-1",
+              "gpa": 0.0,
+              "credits": 3.0
+            },
+            {
+              "term": "2025-2026-2",
+              "gpa": 3.7,
+              "credits": 4.0
+            },
+            {
+              "term": "2026-2027-1",
+              "gpa": 4.0,
+              "credits": 2.0
+            }
+          ],
+          "scale": "教务系统绩点口径（以系统显示为准）"
+        },
+        "extra_rows": {
+          "student_facts": [
+            {
+              "id": 99,
+              "student_id": 1,
+              "key": "official_gpa",
+              "value": "",
+              "detail": null,
+              "fetched_at": "2026-12-28T10:00:00"
+            }
+          ]
+        }
+      }
+    ],
+    "latest_effective_grades": [
+      {
+        "case_id": "latest_base_01",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "id": 2,
+            "student_id": 1,
+            "term": "2025-2026-2",
+            "code": "0113510001",
+            "name": "高等数学",
+            "credits": 4.0,
+            "module": "公共必修",
+            "score": 88.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "重修",
+            "source": "jwxt"
+          },
+          {
+            "id": 6,
+            "student_id": 1,
+            "term": "2025-2026-1",
+            "code": "0113510004",
+            "name": "宪法学",
+            "credits": 3.0,
+            "module": "专业必修",
+            "score": 45.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 0,
+            "exam_type": "初修",
+            "source": "jwxt"
+          },
+          {
+            "id": 3,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": "0113510002",
+            "name": "大学英语",
+            "credits": 2.0,
+            "module": "公共必修",
+            "score": 92.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "初修",
+            "source": "jwxt"
+          },
+          {
+            "id": 4,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": null,
+            "name": "形势与政策",
+            "credits": 0.25,
+            "module": "公共必修",
+            "score": null,
+            "score_text": "合格",
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "考查",
+            "source": "jwxt"
+          }
+        ]
+      },
+      {
+        "case_id": "latest_retake_02",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "id": 2,
+            "student_id": 1,
+            "term": "2025-2026-2",
+            "code": "0113510001",
+            "name": "高等数学",
+            "credits": 4.0,
+            "module": "公共必修",
+            "score": 88.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "重修",
+            "source": "jwxt"
+          },
+          {
+            "id": 6,
+            "student_id": 1,
+            "term": "2025-2026-1",
+            "code": "0113510004",
+            "name": "宪法学",
+            "credits": 3.0,
+            "module": "专业必修",
+            "score": 45.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 0,
+            "exam_type": "初修",
+            "source": "jwxt"
+          },
+          {
+            "id": 3,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": "0113510002",
+            "name": "大学英语",
+            "credits": 2.0,
+            "module": "公共必修",
+            "score": 92.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "初修",
+            "source": "jwxt"
+          },
+          {
+            "id": 4,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": null,
+            "name": "形势与政策",
+            "credits": 0.25,
+            "module": "公共必修",
+            "score": null,
+            "score_text": "合格",
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "考查",
+            "source": "jwxt"
+          }
+        ],
+        "extra_rows": {
+          "grades": [
+            {
+              "id": 92,
+              "student_id": 1,
+              "term": "2026-2027-1",
+              "code": "0113510001",
+              "name": "高等数学",
+              "credits": 4.0,
+              "module": "公共必修",
+              "score": null,
+              "score_text": "",
+              "gpa": null,
+              "is_passed": 1,
+              "exam_type": "重修",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "latest_blank_skip_03",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "id": 2,
+            "student_id": 1,
+            "term": "2025-2026-2",
+            "code": "0113510001",
+            "name": "高等数学",
+            "credits": 4.0,
+            "module": "公共必修",
+            "score": 88.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "重修",
+            "source": "jwxt"
+          },
+          {
+            "id": 6,
+            "student_id": 1,
+            "term": "2025-2026-1",
+            "code": "0113510004",
+            "name": "宪法学",
+            "credits": 3.0,
+            "module": "专业必修",
+            "score": 45.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 0,
+            "exam_type": "初修",
+            "source": "jwxt"
+          },
+          {
+            "id": 3,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": "0113510002",
+            "name": "大学英语",
+            "credits": 2.0,
+            "module": "公共必修",
+            "score": 92.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "初修",
+            "source": "jwxt"
+          },
+          {
+            "id": 4,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": null,
+            "name": "形势与政策",
+            "credits": 0.25,
+            "module": "公共必修",
+            "score": null,
+            "score_text": "合格",
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "考查",
+            "source": "jwxt"
+          }
+        ],
+        "extra_rows": {
+          "grades": [
+            {
+              "id": 93,
+              "student_id": 1,
+              "term": "2026-2027-1",
+              "code": "X3",
+              "name": "未出分新课",
+              "credits": 2.0,
+              "module": "公共必修",
+              "score": null,
+              "score_text": "   ",
+              "gpa": null,
+              "is_passed": 1,
+              "exam_type": "初修",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "latest_text_score_04",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "id": 2,
+            "student_id": 1,
+            "term": "2025-2026-2",
+            "code": "0113510001",
+            "name": "高等数学",
+            "credits": 4.0,
+            "module": "公共必修",
+            "score": 88.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "重修",
+            "source": "jwxt"
+          },
+          {
+            "id": 6,
+            "student_id": 1,
+            "term": "2025-2026-1",
+            "code": "0113510004",
+            "name": "宪法学",
+            "credits": 3.0,
+            "module": "专业必修",
+            "score": 45.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 0,
+            "exam_type": "初修",
+            "source": "jwxt"
+          },
+          {
+            "id": 3,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": "0113510002",
+            "name": "大学英语",
+            "credits": 2.0,
+            "module": "公共必修",
+            "score": 92.0,
+            "score_text": null,
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "初修",
+            "source": "jwxt"
+          },
+          {
+            "id": 4,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": null,
+            "name": "形势与政策",
+            "credits": 0.25,
+            "module": "公共必修",
+            "score": null,
+            "score_text": "合格",
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "考查",
+            "source": "jwxt"
+          },
+          {
+            "id": 94,
+            "student_id": 1,
+            "term": "2026-2027-1",
+            "code": "X4",
+            "name": "等级课",
+            "credits": 1.0,
+            "module": "通识选修",
+            "score": null,
+            "score_text": "优秀",
+            "gpa": null,
+            "is_passed": 1,
+            "exam_type": "初修",
+            "source": "jwxt"
+          }
+        ],
+        "extra_rows": {
+          "grades": [
+            {
+              "id": 94,
+              "student_id": 1,
+              "term": "2026-2027-1",
+              "code": "X4",
+              "name": "等级课",
+              "credits": 1.0,
+              "module": "通识选修",
+              "score": null,
+              "score_text": "优秀",
+              "gpa": null,
+              "is_passed": 1,
+              "exam_type": "初修",
+              "source": "jwxt"
+            }
+          ]
+        }
+      }
+    ],
+    "credits_by_module": [
+      {
+        "case_id": "credits_base_01",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "公共必修": 6.0,
+          "其他课程": 2.0
+        }
+      },
+      {
+        "case_id": "credits_extra_02",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "公共必修": 6.0,
+          "其他课程": 2.0,
+          "专业选修": 2.5
+        },
+        "extra_rows": {
+          "plan_courses": [
+            {
+              "id": 95,
+              "student_id": 1,
+              "module": "专业选修",
+              "code": "X5",
+              "name": "选修已修",
+              "credits": 2.5,
+              "status": "已修",
+              "score": "80",
+              "gpa": "3.0",
+              "suggested_year": "2026-2027-1",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "credits_fraction_03",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "公共必修": 6.25,
+          "其他课程": 2.0
+        },
+        "extra_rows": {
+          "plan_courses": [
+            {
+              "id": 96,
+              "student_id": 1,
+              "module": "公共必修",
+              "code": "X6",
+              "name": "形势与政策2",
+              "credits": 0.25,
+              "status": "已修",
+              "score": "合格",
+              "gpa": null,
+              "suggested_year": "2026-2027-1",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "credits_no_plan_04",
+        "args": {
+          "student_id": 999
+        },
+        "expected": {}
+      }
+    ],
+    "in_progress_credits": [
+      {
+        "case_id": "inprog_base_01",
+        "args": {
+          "student_id": 1,
+          "term": null
+        },
+        "expected": {
+          "专业必修": 3.0
+        }
+      },
+      {
+        "case_id": "inprog_extra_02",
+        "args": {
+          "student_id": 1,
+          "term": null
+        },
+        "expected": {
+          "专业必修": 3.0,
+          "专业选修": 3.0
+        },
+        "extra_rows": {
+          "plan_courses": [
+            {
+              "id": 97,
+              "student_id": 1,
+              "module": "专业选修",
+              "code": "X7",
+              "name": "在修选修",
+              "credits": 3.0,
+              "status": "在修",
+              "score": null,
+              "gpa": null,
+              "suggested_year": "2026-2027-2",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "inprog_term_03",
+        "args": {
+          "student_id": 1,
+          "term": "2026-2027-1"
+        },
+        "expected": {
+          "专业必修": 3.0
+        }
+      },
+      {
+        "case_id": "inprog_empty_04",
+        "args": {
+          "student_id": 999,
+          "term": null
+        },
+        "expected": {}
+      }
+    ],
+    "graduation_check": [
+      {
+        "case_id": "grad_base_01",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "major": "法学",
+          "grade": 2023,
+          "is_demo_plan": false,
+          "has_plan": true,
+          "modules": [
+            {
+              "module": "公共必修",
+              "required": 30.0,
+              "passed": 6.0,
+              "in_progress": 0.0,
+              "gap": 24.0,
+              "projected": 6.0,
+              "status": "gap",
+              "official_earned": 6.0,
+              "official_missing": 24.0,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "专业必修",
+              "required": 40.0,
+              "passed": 0.0,
+              "in_progress": 3.0,
+              "gap": 40.0,
+              "projected": 3.0,
+              "status": "gap",
+              "official_earned": 0.0,
+              "official_missing": 40.0,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "专业选修",
+              "required": 20.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 20.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "通识选修",
+              "required": 10.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 10.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "实践环节",
+              "required": 15.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 15.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            }
+          ],
+          "total_required": 115.0,
+          "total_passed": 6.0,
+          "total_gap": 109.0,
+          "total_in_progress": 3.0,
+          "other_passed": 2.0,
+          "other_courses": [
+            {
+              "name": "创新创业",
+              "credits": 2.0,
+              "score": "85"
+            }
+          ],
+          "official": {
+            "gpa": 3.5,
+            "plan_courses_total": "6",
+            "plan_courses_passed": "3",
+            "plan_courses_failed": null,
+            "plan_courses_untaken": null,
+            "plan_courses_doing": null,
+            "outside_plan_passed": null,
+            "earned_in_plan": 6.0,
+            "missing_by_module_sum": 64.0,
+            "net_diff": 109.0,
+            "stat_time": "2026-12-28 09:00"
+          },
+          "plan_todos": [
+            {
+              "module": "专业必修",
+              "name": "宪法学",
+              "credits": 3.0,
+              "status": "未过",
+              "score": "45",
+              "suggested_year": "2025-2026-1"
+            },
+            {
+              "module": "专业必修",
+              "name": "法理学",
+              "credits": 3.0,
+              "status": "在修",
+              "score": null,
+              "suggested_year": "2026-2027-1"
+            },
+            {
+              "module": "专业选修",
+              "name": "民法学",
+              "credits": 3.0,
+              "status": "未修",
+              "score": null,
+              "suggested_year": "2026-2027-2"
+            }
+          ],
+          "note": "培养要求与修读状态来自教务「教学执行计划 / 学生学业情况」；「未获得学分」按模块逐项计算——选修课超修的学分不能抵扣必修模块缺口；其他课程（计划外）单独列出，是否可抵模块要求以学院认定为准。最终以教务处毕业审核为准。"
+        }
+      },
+      {
+        "case_id": "grad_official_diff_02",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "major": "法学",
+          "grade": 2023,
+          "is_demo_plan": false,
+          "has_plan": true,
+          "modules": [
+            {
+              "module": "公共必修",
+              "required": 30.0,
+              "passed": 6.0,
+              "in_progress": 0.0,
+              "gap": 24.0,
+              "projected": 6.0,
+              "status": "gap",
+              "official_earned": 6.0,
+              "official_missing": 24.0,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "专业必修",
+              "required": 40.0,
+              "passed": 0.0,
+              "in_progress": 3.0,
+              "gap": 40.0,
+              "projected": 3.0,
+              "status": "gap",
+              "official_earned": 0.0,
+              "official_missing": 40.0,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "专业选修",
+              "required": 20.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 20.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": 5.0,
+              "official_missing": 15.0,
+              "matches_official": false,
+              "note": null
+            },
+            {
+              "module": "通识选修",
+              "required": 10.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 10.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": 2.0,
+              "official_missing": 8.0,
+              "matches_official": false,
+              "note": null
+            },
+            {
+              "module": "实践环节",
+              "required": 15.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 15.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            }
+          ],
+          "total_required": 115.0,
+          "total_passed": 6.0,
+          "total_gap": 109.0,
+          "total_in_progress": 3.0,
+          "other_passed": 2.0,
+          "other_courses": [
+            {
+              "name": "创新创业",
+              "credits": 2.0,
+              "score": "85"
+            }
+          ],
+          "official": {
+            "gpa": 3.5,
+            "plan_courses_total": "6",
+            "plan_courses_passed": "3",
+            "plan_courses_failed": null,
+            "plan_courses_untaken": null,
+            "plan_courses_doing": null,
+            "outside_plan_passed": null,
+            "earned_in_plan": 13.0,
+            "missing_by_module_sum": 87.0,
+            "net_diff": 102.0,
+            "stat_time": "2026-12-28 09:00"
+          },
+          "plan_todos": [
+            {
+              "module": "专业必修",
+              "name": "宪法学",
+              "credits": 3.0,
+              "status": "未过",
+              "score": "45",
+              "suggested_year": "2025-2026-1"
+            },
+            {
+              "module": "专业必修",
+              "name": "法理学",
+              "credits": 3.0,
+              "status": "在修",
+              "score": null,
+              "suggested_year": "2026-2027-1"
+            },
+            {
+              "module": "专业选修",
+              "name": "民法学",
+              "credits": 3.0,
+              "status": "未修",
+              "score": null,
+              "suggested_year": "2026-2027-2"
+            }
+          ],
+          "note": "培养要求与修读状态来自教务「教学执行计划 / 学生学业情况」；「未获得学分」按模块逐项计算——选修课超修的学分不能抵扣必修模块缺口；其他课程（计划外）单独列出，是否可抵模块要求以学院认定为准。最终以教务处毕业审核为准。"
+        },
+        "extra_rows": {
+          "student_facts": [
+            {
+              "id": 100,
+              "student_id": 1,
+              "key": "official_earned:专业选修",
+              "value": "5.0",
+              "detail": null,
+              "fetched_at": "2026-12-28T10:00:00"
+            },
+            {
+              "id": 101,
+              "student_id": 1,
+              "key": "official_earned:通识选修",
+              "value": "2.0",
+              "detail": null,
+              "fetched_at": "2026-12-28T10:00:00"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "grad_zero_earned_03",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "major": "法学",
+          "grade": 2023,
+          "is_demo_plan": false,
+          "has_plan": true,
+          "modules": [
+            {
+              "module": "公共必修",
+              "required": 30.0,
+              "passed": 6.0,
+              "in_progress": 0.0,
+              "gap": 24.0,
+              "projected": 6.0,
+              "status": "gap",
+              "official_earned": 0.0,
+              "official_missing": 30.0,
+              "matches_official": false,
+              "note": null
+            },
+            {
+              "module": "专业必修",
+              "required": 40.0,
+              "passed": 0.0,
+              "in_progress": 3.0,
+              "gap": 40.0,
+              "projected": 3.0,
+              "status": "gap",
+              "official_earned": 0.0,
+              "official_missing": 40.0,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "专业选修",
+              "required": 20.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 20.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "通识选修",
+              "required": 10.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 10.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "实践环节",
+              "required": 15.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 15.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            }
+          ],
+          "total_required": 115.0,
+          "total_passed": 6.0,
+          "total_gap": 109.0,
+          "total_in_progress": 3.0,
+          "other_passed": 2.0,
+          "other_courses": [
+            {
+              "name": "创新创业",
+              "credits": 2.0,
+              "score": "85"
+            }
+          ],
+          "official": {
+            "gpa": 3.5,
+            "plan_courses_total": "6",
+            "plan_courses_passed": "3",
+            "plan_courses_failed": null,
+            "plan_courses_untaken": null,
+            "plan_courses_doing": null,
+            "outside_plan_passed": null,
+            "earned_in_plan": 6.0,
+            "missing_by_module_sum": 70.0,
+            "net_diff": 109.0,
+            "stat_time": "2026-12-28 09:00"
+          },
+          "plan_todos": [
+            {
+              "module": "专业必修",
+              "name": "宪法学",
+              "credits": 3.0,
+              "status": "未过",
+              "score": "45",
+              "suggested_year": "2025-2026-1"
+            },
+            {
+              "module": "专业必修",
+              "name": "法理学",
+              "credits": 3.0,
+              "status": "在修",
+              "score": null,
+              "suggested_year": "2026-2027-1"
+            },
+            {
+              "module": "专业选修",
+              "name": "民法学",
+              "credits": 3.0,
+              "status": "未修",
+              "score": null,
+              "suggested_year": "2026-2027-2"
+            }
+          ],
+          "note": "培养要求与修读状态来自教务「教学执行计划 / 学生学业情况」；「未获得学分」按模块逐项计算——选修课超修的学分不能抵扣必修模块缺口；其他课程（计划外）单独列出，是否可抵模块要求以学院认定为准。最终以教务处毕业审核为准。"
+        },
+        "extra_rows": {
+          "student_facts": [
+            {
+              "id": 102,
+              "student_id": 1,
+              "key": "official_earned:公共必修",
+              "value": "0",
+              "detail": null,
+              "fetched_at": "2026-12-28T10:00:00"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "grad_no_student_04",
+        "args": {
+          "student_id": 999
+        },
+        "expected": {
+          "error": "没有学生记录"
+        }
+      },
+      {
+        "case_id": "grad_extra_todo_05",
+        "args": {
+          "student_id": 1
+        },
+        "expected": {
+          "major": "法学",
+          "grade": 2023,
+          "is_demo_plan": false,
+          "has_plan": true,
+          "modules": [
+            {
+              "module": "公共必修",
+              "required": 30.0,
+              "passed": 6.0,
+              "in_progress": 0.0,
+              "gap": 24.0,
+              "projected": 6.0,
+              "status": "gap",
+              "official_earned": 6.0,
+              "official_missing": 24.0,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "专业必修",
+              "required": 40.0,
+              "passed": 0.0,
+              "in_progress": 3.0,
+              "gap": 40.0,
+              "projected": 3.0,
+              "status": "gap",
+              "official_earned": 0.0,
+              "official_missing": 40.0,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "专业选修",
+              "required": 20.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 20.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "通识选修",
+              "required": 10.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 10.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            },
+            {
+              "module": "实践环节",
+              "required": 15.0,
+              "passed": 0.0,
+              "in_progress": 0.0,
+              "gap": 15.0,
+              "projected": 0.0,
+              "status": "gap",
+              "official_earned": null,
+              "official_missing": null,
+              "matches_official": true,
+              "note": null
+            }
+          ],
+          "total_required": 115.0,
+          "total_passed": 6.0,
+          "total_gap": 109.0,
+          "total_in_progress": 3.0,
+          "other_passed": 2.0,
+          "other_courses": [
+            {
+              "name": "创新创业",
+              "credits": 2.0,
+              "score": "85"
+            }
+          ],
+          "official": {
+            "gpa": 3.5,
+            "plan_courses_total": "6",
+            "plan_courses_passed": "3",
+            "plan_courses_failed": null,
+            "plan_courses_untaken": null,
+            "plan_courses_doing": null,
+            "outside_plan_passed": null,
+            "earned_in_plan": 6.0,
+            "missing_by_module_sum": 64.0,
+            "net_diff": 109.0,
+            "stat_time": "2026-12-28 09:00"
+          },
+          "plan_todos": [
+            {
+              "module": "专业必修",
+              "name": "宪法学",
+              "credits": 3.0,
+              "status": "未过",
+              "score": "45",
+              "suggested_year": "2025-2026-1"
+            },
+            {
+              "module": "专业必修",
+              "name": "法理学",
+              "credits": 3.0,
+              "status": "在修",
+              "score": null,
+              "suggested_year": "2026-2027-1"
+            },
+            {
+              "module": "专业选修",
+              "name": "民法学",
+              "credits": 3.0,
+              "status": "未修",
+              "score": null,
+              "suggested_year": "2026-2027-2"
+            },
+            {
+              "module": "专业选修",
+              "name": "未修选修2",
+              "credits": 2.0,
+              "status": "未修",
+              "score": null,
+              "suggested_year": "2026-2027-2"
+            }
+          ],
+          "note": "培养要求与修读状态来自教务「教学执行计划 / 学生学业情况」；「未获得学分」按模块逐项计算——选修课超修的学分不能抵扣必修模块缺口；其他课程（计划外）单独列出，是否可抵模块要求以学院认定为准。最终以教务处毕业审核为准。"
+        },
+        "extra_rows": {
+          "plan_courses": [
+            {
+              "id": 103,
+              "student_id": 1,
+              "module": "专业选修",
+              "code": "X8",
+              "name": "未修选修2",
+              "credits": 2.0,
+              "status": "未修",
+              "score": null,
+              "gpa": null,
+              "suggested_year": "2026-2027-2",
+              "source": "jwxt"
+            }
+          ]
+        }
+      }
+    ],
+    "plan_todos": [
+      {
+        "case_id": "todos_base_01",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "module": "专业必修",
+            "name": "宪法学",
+            "credits": 3.0,
+            "status": "未过",
+            "score": "45",
+            "suggested_year": "2025-2026-1"
+          },
+          {
+            "module": "专业必修",
+            "name": "法理学",
+            "credits": 3.0,
+            "status": "在修",
+            "score": null,
+            "suggested_year": "2026-2027-1"
+          },
+          {
+            "module": "专业选修",
+            "name": "民法学",
+            "credits": 3.0,
+            "status": "未修",
+            "score": null,
+            "suggested_year": "2026-2027-2"
+          }
+        ]
+      },
+      {
+        "case_id": "todos_extra_02",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "module": "专业必修",
+            "name": "宪法学",
+            "credits": 3.0,
+            "status": "未过",
+            "score": "45",
+            "suggested_year": "2025-2026-1"
+          },
+          {
+            "module": "专业选修",
+            "name": "未过选修",
+            "credits": 2.0,
+            "status": "未过",
+            "score": "40",
+            "suggested_year": "2026-2027-1"
+          },
+          {
+            "module": "专业必修",
+            "name": "法理学",
+            "credits": 3.0,
+            "status": "在修",
+            "score": null,
+            "suggested_year": "2026-2027-1"
+          },
+          {
+            "module": "专业选修",
+            "name": "民法学",
+            "credits": 3.0,
+            "status": "未修",
+            "score": null,
+            "suggested_year": "2026-2027-2"
+          }
+        ],
+        "extra_rows": {
+          "plan_courses": [
+            {
+              "id": 104,
+              "student_id": 1,
+              "module": "专业选修",
+              "code": "X9",
+              "name": "未过选修",
+              "credits": 2.0,
+              "status": "未过",
+              "score": "40",
+              "gpa": "0",
+              "suggested_year": "2026-2027-1",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "todos_order_03",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "module": "专业必修",
+            "name": "宪法学",
+            "credits": 3.0,
+            "status": "未过",
+            "score": "45",
+            "suggested_year": "2025-2026-1"
+          },
+          {
+            "module": "专业必修",
+            "name": "法理学",
+            "credits": 3.0,
+            "status": "在修",
+            "score": null,
+            "suggested_year": "2026-2027-1"
+          },
+          {
+            "module": "公共必修",
+            "name": "在修必修",
+            "credits": 1.0,
+            "status": "在修",
+            "score": null,
+            "suggested_year": "2026-2027-1"
+          },
+          {
+            "module": "专业选修",
+            "name": "民法学",
+            "credits": 3.0,
+            "status": "未修",
+            "score": null,
+            "suggested_year": "2026-2027-2"
+          }
+        ],
+        "extra_rows": {
+          "plan_courses": [
+            {
+              "id": 105,
+              "student_id": 1,
+              "module": "公共必修",
+              "code": "XA",
+              "name": "在修必修",
+              "credits": 1.0,
+              "status": "在修",
+              "score": null,
+              "gpa": null,
+              "suggested_year": "2026-2027-1",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "todos_empty_04",
+        "args": {
+          "student_id": 999
+        },
+        "expected": []
+      }
+    ],
+    "ddl_list": [
+      {
+        "case_id": "ddl_open_01",
+        "args": {
+          "student_id": 1,
+          "include_done": false,
+          "now": "2026-12-28T10:00:00"
+        },
+        "expected": [
+          {
+            "id": 3,
+            "student_id": 1,
+            "title": "过期未完成任务",
+            "due_at": "2026-12-20T12:00:00",
+            "source": "manual",
+            "course": null,
+            "status": "open",
+            "is_demo": 0,
+            "hours_left": -190.0,
+            "level": "overdue",
+            "due_label": "12月20日 12:00"
+          },
+          {
+            "id": 1,
+            "student_id": 1,
+            "title": "提交论文",
+            "due_at": "2026-12-29T12:00:00",
+            "source": "manual",
+            "course": null,
+            "status": "open",
+            "is_demo": 0,
+            "hours_left": 26.0,
+            "level": "soon",
+            "due_label": "12月29日 12:00"
+          }
+        ]
+      },
+      {
+        "case_id": "ddl_all_02",
+        "args": {
+          "student_id": 1,
+          "include_done": true,
+          "now": "2026-12-28T10:00:00"
+        },
+        "expected": [
+          {
+            "id": 3,
+            "student_id": 1,
+            "title": "过期未完成任务",
+            "due_at": "2026-12-20T12:00:00",
+            "source": "manual",
+            "course": null,
+            "status": "open",
+            "is_demo": 0,
+            "hours_left": -190.0,
+            "level": "overdue",
+            "due_label": "12月20日 12:00"
+          },
+          {
+            "id": 2,
+            "student_id": 1,
+            "title": "已完成任务",
+            "due_at": "2026-12-25T12:00:00",
+            "source": "manual",
+            "course": null,
+            "status": "done",
+            "is_demo": 0,
+            "hours_left": -70.0,
+            "level": "done",
+            "due_label": "12月25日 12:00"
+          },
+          {
+            "id": 1,
+            "student_id": 1,
+            "title": "提交论文",
+            "due_at": "2026-12-29T12:00:00",
+            "source": "manual",
+            "course": null,
+            "status": "open",
+            "is_demo": 0,
+            "hours_left": 26.0,
+            "level": "soon",
+            "due_label": "12月29日 12:00"
+          }
+        ]
+      },
+      {
+        "case_id": "ddl_extra_03",
+        "args": {
+          "student_id": 1,
+          "include_done": false,
+          "now": "2026-12-28T10:00:00"
+        },
+        "expected": [
+          {
+            "id": 3,
+            "student_id": 1,
+            "title": "过期未完成任务",
+            "due_at": "2026-12-20T12:00:00",
+            "source": "manual",
+            "course": null,
+            "status": "open",
+            "is_demo": 0,
+            "hours_left": -190.0,
+            "level": "overdue",
+            "due_label": "12月20日 12:00"
+          },
+          {
+            "id": 90,
+            "student_id": 1,
+            "title": "临期任务",
+            "due_at": "2026-12-28T20:00:00",
+            "source": "manual",
+            "course": null,
+            "status": "open",
+            "is_demo": 0,
+            "hours_left": 10.0,
+            "level": "urgent",
+            "due_label": "12月28日 20:00"
+          },
+          {
+            "id": 1,
+            "student_id": 1,
+            "title": "提交论文",
+            "due_at": "2026-12-29T12:00:00",
+            "source": "manual",
+            "course": null,
+            "status": "open",
+            "is_demo": 0,
+            "hours_left": 26.0,
+            "level": "soon",
+            "due_label": "12月29日 12:00"
+          }
+        ],
+        "extra_rows": {
+          "ddl_items": [
+            {
+              "id": 90,
+              "student_id": 1,
+              "title": "临期任务",
+              "due_at": "2026-12-28T20:00:00",
+              "source": "manual",
+              "course": null,
+              "status": "open",
+              "is_demo": 0
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "ddl_empty_04",
+        "args": {
+          "student_id": 999,
+          "include_done": false,
+          "now": "2026-12-28T10:00:00"
+        },
+        "expected": []
+      }
+    ],
+    "exams_upcoming": [
+      {
+        "case_id": "exams_base_01",
+        "args": {
+          "student_id": 1,
+          "now": "2026-12-28T10:00:00"
+        },
+        "expected": [
+          {
+            "id": 1,
+            "student_id": 1,
+            "course_name": "高等数学",
+            "exam_at": "2026-12-30T09:00:00",
+            "room": "A101",
+            "seat_no": "15",
+            "kind": "期末",
+            "note": null,
+            "is_demo": 0,
+            "days_left": 2,
+            "date_label": "12月30日 09:00"
+          },
+          {
+            "id": 2,
+            "student_id": 1,
+            "course_name": "大学英语",
+            "exam_at": "2027-01-05T14:00:00",
+            "room": "B202",
+            "seat_no": "22",
+            "kind": "期末",
+            "note": null,
+            "is_demo": 0,
+            "days_left": 8,
+            "date_label": "01月05日 14:00"
+          }
+        ]
+      },
+      {
+        "case_id": "exams_extra_02",
+        "args": {
+          "student_id": 1,
+          "now": "2026-12-28T10:00:00"
+        },
+        "expected": [
+          {
+            "id": 90,
+            "student_id": 1,
+            "course_name": "今晚考试",
+            "exam_at": "2026-12-28T19:00:00",
+            "room": "D404",
+            "seat_no": "9",
+            "kind": "期末",
+            "note": null,
+            "is_demo": 0,
+            "days_left": 0,
+            "date_label": "12月28日 19:00"
+          },
+          {
+            "id": 1,
+            "student_id": 1,
+            "course_name": "高等数学",
+            "exam_at": "2026-12-30T09:00:00",
+            "room": "A101",
+            "seat_no": "15",
+            "kind": "期末",
+            "note": null,
+            "is_demo": 0,
+            "days_left": 2,
+            "date_label": "12月30日 09:00"
+          },
+          {
+            "id": 2,
+            "student_id": 1,
+            "course_name": "大学英语",
+            "exam_at": "2027-01-05T14:00:00",
+            "room": "B202",
+            "seat_no": "22",
+            "kind": "期末",
+            "note": null,
+            "is_demo": 0,
+            "days_left": 8,
+            "date_label": "01月05日 14:00"
+          }
+        ],
+        "extra_rows": {
+          "exams": [
+            {
+              "id": 90,
+              "student_id": 1,
+              "course_name": "今晚考试",
+              "exam_at": "2026-12-28T19:00:00",
+              "room": "D404",
+              "seat_no": "9",
+              "kind": "期末",
+              "note": null,
+              "is_demo": 0
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "exams_bad_date_03",
+        "args": {
+          "student_id": 1,
+          "now": "2026-12-28T10:00:00"
+        },
+        "expected": [
+          {
+            "id": 1,
+            "student_id": 1,
+            "course_name": "高等数学",
+            "exam_at": "2026-12-30T09:00:00",
+            "room": "A101",
+            "seat_no": "15",
+            "kind": "期末",
+            "note": null,
+            "is_demo": 0,
+            "days_left": 2,
+            "date_label": "12月30日 09:00"
+          },
+          {
+            "id": 2,
+            "student_id": 1,
+            "course_name": "大学英语",
+            "exam_at": "2027-01-05T14:00:00",
+            "room": "B202",
+            "seat_no": "22",
+            "kind": "期末",
+            "note": null,
+            "is_demo": 0,
+            "days_left": 8,
+            "date_label": "01月05日 14:00"
+          }
+        ],
+        "extra_rows": {
+          "exams": [
+            {
+              "id": 91,
+              "student_id": 1,
+              "course_name": "坏日期考试",
+              "exam_at": "not-a-date",
+              "room": "E505",
+              "seat_no": "1",
+              "kind": "期末",
+              "note": null,
+              "is_demo": 0
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "exams_empty_04",
+        "args": {
+          "student_id": 999,
+          "now": "2026-12-28T10:00:00"
+        },
+        "expected": []
+      }
+    ],
+    "sessions_in_week": [
+      {
+        "case_id": "sessions_w1_01",
+        "args": {
+          "student_id": 1,
+          "term": "2026-2027-1",
+          "week": 1
+        },
+        "expected": [
+          {
+            "session_id": 100,
+            "course": "高等数学",
+            "teacher": "张老师",
+            "credits": 4.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 1,
+            "weekday_cn": "周一",
+            "period_start": 1,
+            "period_end": 2,
+            "room": "A101",
+            "campus": "渝北",
+            "weeks": "1-16(单)"
+          },
+          {
+            "session_id": 102,
+            "course": "大学英语",
+            "teacher": "李老师",
+            "credits": 2.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 2,
+            "weekday_cn": "周二",
+            "period_start": 1,
+            "period_end": 2,
+            "room": "B202",
+            "campus": "渝北",
+            "weeks": "1-8,10-16"
+          },
+          {
+            "session_id": 101,
+            "course": "高等数学",
+            "teacher": "张老师",
+            "credits": 4.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 3,
+            "weekday_cn": "周三",
+            "period_start": 3,
+            "period_end": 4,
+            "room": "A101",
+            "campus": "渝北",
+            "weeks": "1-16"
+          }
+        ]
+      },
+      {
+        "case_id": "sessions_w2_02",
+        "args": {
+          "student_id": 1,
+          "term": "2026-2027-1",
+          "week": 2
+        },
+        "expected": [
+          {
+            "session_id": 102,
+            "course": "大学英语",
+            "teacher": "李老师",
+            "credits": 2.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 2,
+            "weekday_cn": "周二",
+            "period_start": 1,
+            "period_end": 2,
+            "room": "B202",
+            "campus": "渝北",
+            "weeks": "1-8,10-16"
+          },
+          {
+            "session_id": 101,
+            "course": "高等数学",
+            "teacher": "张老师",
+            "credits": 4.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 3,
+            "weekday_cn": "周三",
+            "period_start": 3,
+            "period_end": 4,
+            "room": "A101",
+            "campus": "渝北",
+            "weeks": "1-16"
+          },
+          {
+            "session_id": 103,
+            "course": "形势与政策",
+            "teacher": "王老师",
+            "credits": 0.25,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 5,
+            "weekday_cn": "周五",
+            "period_start": 7,
+            "period_end": 8,
+            "room": "C303",
+            "campus": "渝北",
+            "weeks": "1-8(双)"
+          }
+        ]
+      },
+      {
+        "case_id": "sessions_w9_03",
+        "args": {
+          "student_id": 1,
+          "term": "2026-2027-1",
+          "week": 9
+        },
+        "expected": [
+          {
+            "session_id": 100,
+            "course": "高等数学",
+            "teacher": "张老师",
+            "credits": 4.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 1,
+            "weekday_cn": "周一",
+            "period_start": 1,
+            "period_end": 2,
+            "room": "A101",
+            "campus": "渝北",
+            "weeks": "1-16(单)"
+          },
+          {
+            "session_id": 101,
+            "course": "高等数学",
+            "teacher": "张老师",
+            "credits": 4.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 3,
+            "weekday_cn": "周三",
+            "period_start": 3,
+            "period_end": 4,
+            "room": "A101",
+            "campus": "渝北",
+            "weeks": "1-16"
+          }
+        ]
+      },
+      {
+        "case_id": "sessions_extra_04",
+        "args": {
+          "student_id": 1,
+          "term": "2026-2027-1",
+          "week": 3
+        },
+        "expected": [
+          {
+            "session_id": 100,
+            "course": "高等数学",
+            "teacher": "张老师",
+            "credits": 4.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 1,
+            "weekday_cn": "周一",
+            "period_start": 1,
+            "period_end": 2,
+            "room": "A101",
+            "campus": "渝北",
+            "weeks": "1-16(单)"
+          },
+          {
+            "session_id": 102,
+            "course": "大学英语",
+            "teacher": "李老师",
+            "credits": 2.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 2,
+            "weekday_cn": "周二",
+            "period_start": 1,
+            "period_end": 2,
+            "room": "B202",
+            "campus": "渝北",
+            "weeks": "1-8,10-16"
+          },
+          {
+            "session_id": 101,
+            "course": "高等数学",
+            "teacher": "张老师",
+            "credits": 4.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 3,
+            "weekday_cn": "周三",
+            "period_start": 3,
+            "period_end": 4,
+            "room": "A101",
+            "campus": "渝北",
+            "weeks": "1-16"
+          },
+          {
+            "session_id": 900,
+            "course": "高等数学",
+            "teacher": "张老师",
+            "credits": 4.0,
+            "category": "必修",
+            "module": "公共必修",
+            "weekday": 5,
+            "weekday_cn": "周五",
+            "period_start": 5,
+            "period_end": 6,
+            "room": "F606",
+            "campus": "渝北",
+            "weeks": "3-16(单)"
+          }
+        ],
+        "extra_rows": {
+          "sessions": [
+            {
+              "id": 900,
+              "course_id": 10,
+              "weekday": 5,
+              "period_start": 5,
+              "period_end": 6,
+              "weeks": "3-16(单)",
+              "room": "F606",
+              "campus": "渝北"
+            }
+          ]
+        }
+      }
+    ],
+    "failed_courses": [
+      {
+        "case_id": "failed_base_01",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "name": "宪法学",
+            "term": "2025-2026-1",
+            "credits": 3.0,
+            "score": 45.0,
+            "score_text": null,
+            "attempts": "正常考试 45"
+          }
+        ]
+      },
+      {
+        "case_id": "failed_extra_02",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [
+          {
+            "name": "宪法学",
+            "term": "2025-2026-1",
+            "credits": 3.0,
+            "score": 45.0,
+            "score_text": null,
+            "attempts": "正常考试 45"
+          },
+          {
+            "name": "新不及格",
+            "term": "2026-2027-1",
+            "credits": 2.0,
+            "score": 30.0,
+            "score_text": null,
+            "attempts": "正常考试 30"
+          }
+        ],
+        "extra_rows": {
+          "grades": [
+            {
+              "id": 95,
+              "student_id": 1,
+              "term": "2026-2027-1",
+              "code": "XB",
+              "name": "新不及格",
+              "credits": 2.0,
+              "module": "专业选修",
+              "score": 30.0,
+              "score_text": null,
+              "gpa": null,
+              "is_passed": 0,
+              "exam_type": "初修",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "failed_retake_pass_03",
+        "args": {
+          "student_id": 1
+        },
+        "expected": [],
+        "extra_rows": {
+          "grades": [
+            {
+              "id": 96,
+              "student_id": 1,
+              "term": "2026-2027-1",
+              "code": "0113510004",
+              "name": "宪法学",
+              "credits": 3.0,
+              "module": "专业必修",
+              "score": 75.0,
+              "score_text": null,
+              "gpa": null,
+              "is_passed": 1,
+              "exam_type": "重修",
+              "source": "jwxt"
+            }
+          ]
+        }
+      },
+      {
+        "case_id": "failed_empty_04",
+        "args": {
+          "student_id": 999
+        },
+        "expected": []
+      }
+    ]
+  },
+  "rounding_cases": {
+    "py_round": [
+      {
+        "x": 0.5,
+        "n": 0,
+        "expected": 0.0
+      },
+      {
+        "x": 1.5,
+        "n": 0,
+        "expected": 2.0
+      },
+      {
+        "x": 2.5,
+        "n": 0,
+        "expected": 2.0
+      },
+      {
+        "x": 3.5,
+        "n": 0,
+        "expected": 4.0
+      },
+      {
+        "x": -0.5,
+        "n": 0,
+        "expected": -0.0
+      },
+      {
+        "x": -1.5,
+        "n": 0,
+        "expected": -2.0
+      },
+      {
+        "x": 2.675,
+        "n": 2,
+        "expected": 2.67
+      },
+      {
+        "x": 0.125,
+        "n": 2,
+        "expected": 0.12
+      },
+      {
+        "x": 0.135,
+        "n": 2,
+        "expected": 0.14
+      },
+      {
+        "x": 1.005,
+        "n": 2,
+        "expected": 1.0
+      },
+      {
+        "x": 2.5,
+        "n": 1,
+        "expected": 2.5
+      },
+      {
+        "x": 0.25,
+        "n": 1,
+        "expected": 0.2
+      },
+      {
+        "x": 0.35,
+        "n": 1,
+        "expected": 0.3
+      },
+      {
+        "x": 1.25,
+        "n": 1,
+        "expected": 1.2
+      },
+      {
+        "x": 1.35,
+        "n": 1,
+        "expected": 1.4
+      },
+      {
+        "x": 88.0,
+        "n": 2,
+        "expected": 88.0
+      },
+      {
+        "x": 3.14159,
+        "n": 3,
+        "expected": 3.142
+      },
+      {
+        "x": 0.0,
+        "n": 2,
+        "expected": 0.0
+      },
+      {
+        "x": 12.345,
+        "n": 2,
+        "expected": 12.35
+      }
+    ],
+    "score_to_gpa": [
+      {
+        "score": 95,
+        "expected": 4.0
+      },
+      {
+        "score": 90,
+        "expected": 4.0
+      },
+      {
+        "score": 89,
+        "expected": 3.7
+      },
+      {
+        "score": 85,
+        "expected": 3.7
+      },
+      {
+        "score": 84,
+        "expected": 3.3
+      },
+      {
+        "score": 82,
+        "expected": 3.3
+      },
+      {
+        "score": 81,
+        "expected": 3.0
+      },
+      {
+        "score": 78,
+        "expected": 3.0
+      },
+      {
+        "score": 77,
+        "expected": 2.7
+      },
+      {
+        "score": 75,
+        "expected": 2.7
+      },
+      {
+        "score": 74,
+        "expected": 2.3
+      },
+      {
+        "score": 72,
+        "expected": 2.3
+      },
+      {
+        "score": 71,
+        "expected": 2.0
+      },
+      {
+        "score": 68,
+        "expected": 2.0
+      },
+      {
+        "score": 67,
+        "expected": 1.5
+      },
+      {
+        "score": 64,
+        "expected": 1.5
+      },
+      {
+        "score": 63,
+        "expected": 1.0
+      },
+      {
+        "score": 60,
+        "expected": 1.0
+      },
+      {
+        "score": 59,
+        "expected": 0.0
+      },
+      {
+        "score": 0,
+        "expected": 0.0
+      },
+      {
+        "score": null,
+        "expected": null
+      }
+    ]
+  }
+}

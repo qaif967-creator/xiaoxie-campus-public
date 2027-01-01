@@ -1,0 +1,23 @@
+{
+  "tests": [
+    {
+      "name": "CAS_LOGIN_URL 指向 dc.swupl.edu.cn 并携带 njwxt service 回跳",
+      "status": "passed"
+    },
+    {
+      "name": "buildSameWindowNavScript 重写 window.open 并剥离 target=_blank",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：v1.9.0 资料库去重校园通知、设置页按钮等宽对称且无多余绿色文案与测试推送钮",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：v1.9.0 AI 回复 **加粗** Markdown 渲染不暴露星号",
+      "status": "passed"
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+}

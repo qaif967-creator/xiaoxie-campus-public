@@ -1,0 +1,23 @@
+{
+  "tests": [
+    {
+      "name": "真浏览器：资料库搜索优先且制度按分类折叠分组",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：顶栏与底栏安全区留白及按钮按压反馈",
+      "status": "passed"
+    },
+    {
+      "name": "栈页面动画启用且所有主页面顶栏使用安全区insets",
+      "status": "passed"
+    },
+    {
+      "name": "状态栏底色与公文纸一致且深色图标",
+      "status": "passed"
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+}

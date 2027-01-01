@@ -1,0 +1,63 @@
+{
+  "tests": [
+    {
+      "name": "正式模式有效邀请码核销与无效码 401 invite_invalid",
+      "status": "passed"
+    },
+    {
+      "name": "云端只存令牌 SHA-256 哈希与 key_hint",
+      "status": "passed"
+    },
+    {
+      "name": "内测不带邀请码自动激活签发令牌且 invite_id 为 NULL",
+      "status": "passed"
+    },
+    {
+      "name": "激活接口 IP 限流触发 rate_limited",
+      "status": "passed"
+    },
+    {
+      "name": "每设备每日 20 轮配额首次达限返回 429 quota_exceeded",
+      "status": "passed"
+    },
+    {
+      "name": "同 turn_id 工具续传不重复扣配额",
+      "status": "passed"
+    },
+    {
+      "name": "云端 14 表初始化零个人学业表",
+      "status": "passed"
+    },
+    {
+      "name": "健康检查返回固定 service 字段",
+      "status": "passed"
+    },
+    {
+      "name": "启动自检拒绝模型回环地址",
+      "status": "passed"
+    },
+    {
+      "name": "云端 DDL 不含学生个人表",
+      "status": "passed"
+    },
+    {
+      "name": "云端库不引用旧本地 data/campus.db",
+      "status": "passed"
+    },
+    {
+      "name": "单行 stdout JSON 契约字段齐全",
+      "status": "passed"
+    },
+    {
+      "name": "运行前后 data/campus.db SHA-256 完全一致",
+      "status": "passed"
+    },
+    {
+      "name": "隔离执行 27 项旧接口检查且退出码 0",
+      "status": "passed"
+    }
+  ],
+  "passed": 14,
+  "failed": 0,
+  "total": 14
+}

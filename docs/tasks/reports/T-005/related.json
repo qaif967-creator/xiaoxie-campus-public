@@ -1,0 +1,31 @@
+{
+  "tests": [
+    {
+      "name": "初始路由为 assistant 且底部 3 Tab 顺序固定",
+      "status": "passed"
+    },
+    {
+      "name": "切 settings 隐藏底栏且返回后草稿保留",
+      "status": "passed"
+    },
+    {
+      "name": "试用模式明文例外严格等于 43.136.53.73",
+      "status": "passed"
+    },
+    {
+      "name": "正式模式明文例外为 0 个",
+      "status": "passed"
+    },
+    {
+      "name": "serverUrlPolicy 拒绝非白名单明文地址",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器首屏助手与三标签几何可见可点",
+      "status": "passed"
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "total": 6
+}

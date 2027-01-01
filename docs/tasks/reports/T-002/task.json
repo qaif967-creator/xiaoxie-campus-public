@@ -1,0 +1,31 @@
+{
+  "tests": [
+    {
+      "name": "正式模式有效邀请码核销与无效码 401 invite_invalid",
+      "status": "passed"
+    },
+    {
+      "name": "云端只存令牌 SHA-256 哈希与 key_hint",
+      "status": "passed"
+    },
+    {
+      "name": "内测不带邀请码自动激活签发令牌且 invite_id 为 NULL",
+      "status": "passed"
+    },
+    {
+      "name": "激活接口 IP 限流触发 rate_limited",
+      "status": "passed"
+    },
+    {
+      "name": "每设备每日 20 轮配额首次达限返回 429 quota_exceeded",
+      "status": "passed"
+    },
+    {
+      "name": "同 turn_id 工具续传不重复扣配额",
+      "status": "passed"
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "total": 6
+}

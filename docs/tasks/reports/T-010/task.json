@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "首次基线按 8 模块串行且并发峰值为 1",
+      "status": "passed"
+    },
+    {
+      "name": "CAS 302 静默续期成功并限制在 RISK-10 次数内",
+      "status": "passed"
+    },
+    {
+      "name": "CAS 密码表单转 need_login 且抑制期零自动请求",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

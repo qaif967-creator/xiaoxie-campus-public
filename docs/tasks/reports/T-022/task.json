@@ -1,0 +1,23 @@
+{
+  "tests": [
+    {
+      "name": "资料切块与考点提炼本地规则（标题/序号优先）",
+      "status": "passed"
+    },
+    {
+      "name": "规划引擎按倒计时×每日分钟×掌握度生成今日任务且一句话微调即时重排",
+      "status": "passed"
+    },
+    {
+      "name": "原文挖空出题判分：答对+20答错-30入错题本并联动重排",
+      "status": "passed"
+    },
+    {
+      "name": "study 五表 DDL 幂等建表且与 27 表基线互不干扰",
+      "status": "passed"
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+}

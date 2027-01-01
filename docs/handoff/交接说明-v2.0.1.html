@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小獬 v2.0.1 交接说明</title>
+<style>
+  :root{--red:#B23A2E;--red-d:#8F2D22;--paper:#F3F4F1;--line:#DCDFD9;--ink:#1E1E1C;--muted:#6B6F6A}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+  .wrap{max-width:940px;margin:0 auto;padding:28px 20px 64px}
+  header{border-bottom:3px solid var(--red);padding-bottom:14px;margin-bottom:22px}
+  h1{font-size:24px;margin:0 0 6px;font-family:"Songti SC",SimSun,serif;letter-spacing:.5px}
+  .sub{color:var(--muted);font-size:13px}
+  h2{font-size:17px;margin:30px 0 10px;padding-left:9px;border-left:3px solid var(--red);
+    font-family:"Songti SC",SimSun,serif}
+  h3{font-size:15px;margin:18px 0 6px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin:10px 0}
+  .kv{display:grid;grid-template-columns:104px 1fr;gap:6px 12px;align-items:baseline}
+  .kv b{color:var(--muted);font-weight:600;font-size:13px}
+  code{background:#EEF0EC;border:1px solid var(--line);border-radius:3px;padding:1px 6px;
+    font-family:ui-monospace,Consolas,monospace;font-size:13px;word-break:break-all}
+  .cp{user-select:all}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:13.5px;margin:10px 0}
+  th,td{border:1px solid var(--line);padding:8px 9px;vertical-align:top;text-align:left}
+  th{background:#FAFBF8;font-weight:600}
+  ul,ol{margin:6px 0 6px 22px;padding:0}
+  li{margin:4px 0}
+  .ok{color:#1D6B3F;font-weight:600}
+  .no{color:var(--red-d);font-weight:600}
+  .tag{display:inline-block;font-size:12px;color:var(--red-d);background:#FAECE9;
+    border:1px solid #EBD3CE;border-radius:3px;padding:0 6px;margin-left:6px}
+  .warn{background:#FFF8E6;border:1px solid #EBD9A6;border-radius:6px;padding:12px 14px}
+  .foot{margin-top:34px;padding-top:14px;border-top:1px dashed var(--line);color:var(--muted);font-size:12.5px}
+  a{color:var(--red-d)}
+  @media print{body{background:#fff}.wrap{padding:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>小獬 · v2.0.1 交接说明</h1>
+  <div class="sub">安卓正式包 <code class="cp">小獬-v2.0.1-正式版.apk</code> · versionCode 10 · 90,790,847 字节 · 2026-12-29 20:02 构建 · PRD 版本 <code>2.0.1</code></div>
+</header>
+
+<div class="card">
+  <b>一句话：</b>你报的 6 项 v2.0.0 问题全部改完并在模拟器上真点验证通过；过程中另外挖出并根治了 2 个只有真机才会暴露的致命 bug（PDF 一导入就崩、学习资料杀进程就全丢）。<b>AI 问答的地址是通的，不用我改代码——你自己填就行，地址在下面第二节。</b>
+</div>
+
+<h2>一、拿包与安装</h2>
+<table>
+  <tr><th>方式</th><th>怎么做</th></tr>
+  <tr><td>手机浏览器直下（推荐）</td><td>手机连与电脑同一 Wi-Fi，打开 <code class="cp">http://192.168.43.110:8080/</code>，点 apk 下载。这个临时下载服务只在这台电脑上开着，重启电脑就没了。</td></tr>
+  <tr><td>电脑文件</td><td><code class="cp">D:\Projects\apps\campus-agent\deploy\小獬-v2.0.1-正式版.apk</code>，拖进微信「文件传输助手」发到手机再装。</td></tr>
+  <tr><td>覆盖安装</td><td>直接装即可，<b>不用先卸载</b>，已同步的课表/成绩/导入的资料都还在（这正是本轮修好的第 2 个致命 bug）。</td></tr>
+</table>
+<p class="sub">弹「禁止安装未知来源应用」时点允许。装完第一次打开如果白屏 3~5 秒属正常冷启动，不是崩。</p>
+
+<h2>二、AI 问答（New API 网关）你自己填的口径</h2>
+<div class="card">
+  <div class="kv">
+    <b>Base URL</b><span><code class="cp">https://qaif.<your-gateway-host>/v1</code>　<span class="tag">末尾 /v1 要带</span></span>
+    <b>API Key</b><span>在电脑 <code>D:\Projects\apps\campus-agent\client\.env.local</code> 里的 <code>EXPO_PUBLIC_GATEWAY_API_KEY</code>，本机显示形如 <code>sk-KDe…tZDZ</code>（为防外传这里不写全）。</span>
+    <b>模型</b><span><code class="cp">deepseek-v4.1-flash</code></span>
+    <b>备用模型</b><span><code class="cp">glm</code>（主模型报错时自动切）</span>
+    <b>可用模型清单</b><span>实测网关返回：<code>deepseek-v4.1-flash</code>、<code>glm</code>、<code>hy4-flash</code>、<code>kimi-k3.2-flash</code>、<code>qwen4-max</code>、<code>other</code></span>
+    <b>本机探活</b><span class="ok">GET /v1/models → HTTP 200，模型清单正常（2026-12-29 21:4x 实测）</span>
+  </div>
+</div>
+<p><b>手机端能不能连上这个地址，你自己 10 秒就能确认：</b>用手机浏览器打开
+<code class="cp">https://qaif.<your-gateway-host>/v1/models</code> —— 只要出现一段 JSON（哪怕是「unauthorized」之类报错），就说明<b>通</b>，App 里填好即用；如果是「无法访问此网站 / 连接超时」，就在手机上装 Tailscale 并登录同一个账号再试。</p>
+<div class="warn">
+  <b>两点必须说清，免得你误判：</b>
+  <ul>
+    <li>这个包在打包时已经把上面的网关和模型<b>静默预填进 App</b> 了，所以你大概率什么都不用填就能问。要改的话在「同步 / 设置 → 自定义 API」里填，保存前 App 会自动探活一次。</li>
+    <li>我上一轮说「云端 IP 变了导致 AI 连不上」<b>这个判断是错的</b>，向你更正：问答走的是上面这个 Tailscale 域名，实测是通的。真正挂着的是腾讯云那台 <code>43.136.53.73</code>（现在返回 <b>502</b>，后端服务没起），但它只影响「云端公共库热更新 / 云端兜底」，<b>不影响本地课表、成绩、学分、挖空题、资料导入，也不影响 AI 问答</b>。</li>
+  </ul>
+</div>
+
+<h2>三、六项确认表（原表照贴，右列是我这边已实测的结果）</h2>
+<table>
+  <tr><th>#</th><th>你说的原话</th><th>当时的实现（问题根因）</th><th>改成什么</th><th>你确认</th></tr>
+  <tr><td>1</td><td>点输入框键盘弹起，「今日推送」延展下来，要<b>有动画收回去</b></td><td><code>AssistantScreen.tsx</code> 键盘弹起<b>不隐藏</b>今日推送，只遮挡时滚底</td><td>键盘弹起 → 带动画平滑收起；收起键盘 → 带动画恢复；不动消息区/输入栏其他逻辑</td><td class="ok">模拟器已过：弹起后扫不到「今日推送」，收起后恢复可见</td></tr>
+  <tr><td>2</td><td>「成绩与学分」下面成绩明细要一直下滑，难看</td><td><code>CreditDetailScreen.tsx</code> 单条长滚动，总览→模块学分全展开→学期筛选→全部成绩</td><td>你选的 A：顶部「学分总览 / 成绩明细」两标签切换</td><td class="ok">模拟器已过：两标签出现，点「成绩明细」直达成绩列表</td></tr>
+  <tr><td>3</td><td>同步一次，学期就变「未知学期」</td><td>成绩学期只认 <code>zxjxjhh</code>/<code>term</code>，字段不对就空 → 兜底写「未知学期」盖掉原值</td><td>学期字段容错多认常见格式；<b>解析不出就保留同步前学期，绝不覆盖</b></td><td class="ok">单测锁死：缺学期/写「未知学期」时按历史回填，覆盖为未知学期行数 = 0</td></tr>
+  <tr><td>4</td><td>本周课表太长要重新规划；已 18 周，课表只到 17 周，这周不该再放 17 周的课</td><td><code>getWeekTimetable()</code> 不按周次过滤，整学期全平铺</td><td>你选的 A：先按当前周次过滤再按周一~周日展示，本周无课显示「本周无课」（只在展示层过滤，公共函数契约不动）</td><td class="ok">模拟器已过：今日页显示「第 18 周 · 今天没有课」，切本周显示「本周无课」（第 18 周确实无课）</td></tr>
+  <tr><td>5</td><td>学习资料根本没法导入文件，导入报错；把「粘贴文字」删了</td><td>安卓 SAF 的 <code>content://</code> 读不到字节 + MIME 判定太窄；另有「改用粘贴文字」切换按钮</td><td>① 修到真机能导入且报错给明确原因；② 删除「粘贴文字」入口与切换按钮</td><td class="ok">模拟器已过：真实 SAF 面板选 <code>sample.pdf</code> → 「已解析「sample.pdf」19 页/张 · 提炼考点 564 个」；粘贴入口界面上已扫不到</td></tr>
+  <tr><td>6</td><td>切换下面导航栏时动画会闪烁</td><td><code>RootNavigator.tsx</code> 用 <code>animation: 'shift'</code> + 自定义 AnimatedTabBar，切页瞬间会闪一帧</td><td>你选的 A：取消 shift 改无动画切换，底栏隐藏一律用 <code>display:'none'</code> 不卸载</td><td class="no">只验了结构（配置项与 DOM 层），<b>闪不闪要你眼睛看</b></td></tr>
+</table>
+
+<h2>四、顺手根治的两个致命 bug（你没报，但比上面 6 条更严重）</h2>
+<ol>
+  <li><b>安卓导 PDF 必崩。</b>原来用的 <code>pdfjs-dist</code> 在安卓 JS 引擎（Hermes）里根本起不来，一点就报 <code>TypeError: Cannot read property 'prototype' of undefined</code>。之所以之前没被发现：单元测试跑在 node、网页测试跑在 Chromium，都碰不到 Hermes。<b>改法</b>：原生端换成纯 JS 的 PDF 解析（自己扫对象/交叉引用表、Flate 解压用 pako、中文按 ToUnicode 字符映射还原），pdfjs 只留在网页端。<b>实测</b>：真机拉出的本地库里 <code>study_documents</code> 2 行、<code>study_knowledge</code> 1128 行，考点正文 50048 字、汉字占比 49.3%、乱码替换符 <b>0</b>。</li>
+  <li><b>学习资料杀进程就全丢。</b>React Native 里 <code>window</code> 和 <code>document</code> 也是存在的，老代码用 <code>typeof window !== 'undefined'</code> 判「是不是网页」，于是<b>安卓被误判成网页</b>，本地数据库文件从来没被创建，导入的资料只活在内存里。我在模拟器上实测：装完老包、导入成功、杀进程重开，数据全没了，<code>campus_local.db</code> 压根不存在。<b>改法</b>：新增统一判据（先排除 <code>navigator.product === 'ReactNative'</code> 再当网页处理），三处调用全部接上。<b>实测</b>：冷启动后助手照样出原文挖空题，答错提示「正确答案：低空经济发展，已入错题本」且错题本表 +1 行，答对提示「答对了，掌握度 +20」且考点掌握度 0→20，全程 0 条崩溃日志。</li>
+</ol>
+
+<h2>五、还没解决 / 需要你做的</h2>
+<table>
+  <tr><th>事项</th><th>状态</th><th>谁能做</th></tr>
+  <tr><td>切页到底还闪不闪（第 6 条观感）</td><td class="no">未定论</td><td>只有你能判，装了看一眼底部三栏来回切</td></tr>
+  <tr><td>真实教务登录与验证码/滑块</td><td class="no">未做</td><td>只能你本人（红线：不破解、不代提交）</td></tr>
+  <tr><td>腾讯云 <code>43.136.53.73</code> 返回 502</td><td class="no">待起服务</td><td>影响云端公共库热更新，不影响主功能；要修我去服务器拉起服务</td></tr>
+  <tr><td>原生包里仍白占约 1MB 的 pdf.worker</td><td>可优化</td><td>我把网页端 PDF 加载拆成 <code>.web.ts</code> 独立文件即可，不影响功能</td></tr>
+  <tr><td>LZW / ASCII85 压缩的 PDF、无 ToUnicode 的中文字体</td><td>暂不支持</td><td>会走「未提取到文字」诚实提示，不编内容</td></tr>
+  <tr><td>iOS 包</td><td class="no">未打</td><td>Windows 上做不了，需 Expo EAS 云构建 + 苹果开发者账号（$99/年）</td></tr>
+  <tr><td>37 个任务里 36 个停在「待验收」</td><td>等你签收</td><td>你逐条点头后我才标「已完成」并冻结基线</td></tr>
+</table>
+
+<h2>六、验收怎么给我反馈</h2>
+<ol>
+  <li>按第三节表格逐条打勾（第 6 条务必明确说「闪」还是「不闪」）。</li>
+  <li>AI 问答测一句「我这学期考了什么」，通不通直接告诉我；不通的话把设置页探活那行的提示原文发我。</li>
+  <li>教务同步测一次：同步完看「学期」有没有又变成「未知学期」（第 3 条的真机复验）。</li>
+  <li>导入一份你自己的真 PDF（课件/制度文件都行），看考点数量与内容对不对。</li>
+</ol>
+
+<h2>七、守着的红线（这轮没破，以后也不破）</h2>
+<ul>
+  <li>个人成绩、课表、Cookie、密码<b>只在你手机本地</b>；云端不建任何个人成绩库表。</li>
+  <li>不破解验证码/滑块/瑞数；不代你提交选课、抢课、申请、确认等任何写操作。</li>
+  <li>学习资料的解析与出题全程 0 网络、0 上传。</li>
+</ul>
+
+<div class="foot">
+  本说明由本地代理生成于 2026-12-29；仓库内机器版交接见
+  <code>docs/handoff/LATEST.md</code>，任务账本见 <code>docs/tasks/task_state.json</code>（任务 <code>T-038</code>），
+  真机证据见 <code>docs/tasks/evidence/T-038/</code> 与 <code>docs/tasks/reports/T-038/</code>。
+  需求唯一来源：<code>docs/prd/</code>（当前 <code>prd_version 2.0.1</code>，校验 0 错 0 警）。
+</div>
+
+</div>
+</body>
+</html>

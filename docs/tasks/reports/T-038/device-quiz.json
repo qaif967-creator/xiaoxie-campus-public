@@ -1,0 +1,21 @@
+{
+  "suite": "emulator-persistence-quiz",
+  "tests": [
+    {
+      "name": "冷启动重启后助手仍出原文挖空题（题干来自已导入资料原文）",
+      "status": "passed"
+    },
+    {
+      "name": "答错一次提示「正确答案：…，已入错题本」且 study_wrong_book 行数 +1",
+      "status": "passed"
+    },
+    {
+      "name": "答对一次提示「答对了，掌握度 +20」且 study_knowledge.mastery 由 0 变 20",
+      "status": "passed"
+    },
+    {
+      "name": "真机挖空判分全程 FATAL 行数 = 0",
+      "status": "passed"
+    }
+  ]
+}

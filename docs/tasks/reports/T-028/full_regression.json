@@ -1,0 +1,115 @@
+{
+  "tests": [
+    {
+      "name": "GET / 返回首页",
+      "status": "passed"
+    },
+    {
+      "name": "GET /static/app.js",
+      "status": "passed"
+    },
+    {
+      "name": "GET /static/app.css",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/health",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/home 有学生信息",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/home 周次有效",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/home 今日/明日课程字段齐全",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/home 学业进度自洽",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/schedule 第1周筛选正确（0 节）",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/schedule 第5周筛选正确（0 节）",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/schedule 第18周筛选正确（0 节）",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/grades 有绩点",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/grades 未通过列表字段完整",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/progress 总学分与模块自洽",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/progress 未修明细可解析",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/ddl 列表可用",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/exams 结构有效",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/kb/search 命中条款",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/docs 制度文档 >= 28 份",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/services 有官方入口",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/sources 状态如实",
+      "status": "passed"
+    },
+    {
+      "name": "POST /api/ask 毕业问题",
+      "status": "passed"
+    },
+    {
+      "name": "POST /api/ask 课表问题",
+      "status": "passed"
+    },
+    {
+      "name": "POST /api/ask 政策问题带引用",
+      "status": "passed"
+    },
+    {
+      "name": "POST /api/ask 无关问题会拒答",
+      "status": "passed"
+    },
+    {
+      "name": "DDL 当前无待办，跳过 toggle（非失败）",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/export 可导出",
+      "status": "passed"
+    }
+  ],
+  "passed": 27,
+  "failed": 0,
+  "total": 27
+}

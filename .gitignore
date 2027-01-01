@@ -1,0 +1,38 @@
+# 密钥与本地配置
+.env
+.env.*
+*.key
+*.pem
+
+# 数据库与个人隐私数据
+*.db
+*.sqlite
+*.sqlite3
+data/raw/
+data/state/
+
+# 含个人学业信息的截图（仅保留在本地）
+docs/screenshots/real_*.png
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+logs/
+*.log
+
+*.db-wal
+*.db-shm
+*.db-journal
+
+# 安装包构建产物（大二进制，单独交付不入库）
+*.apk
+*.aab
+client/.env.local
+client/assets/campus_seed.json
+client/assets/official_pack.json
+client/assets/personal_seed.json

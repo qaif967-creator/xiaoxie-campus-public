@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "确认词非「清除」时禁用且正确后个人表清零保留公开缓存",
+      "status": "passed"
+    },
+    {
+      "name": "SQLite VACUUM 后密码明文字节出现次数为 0",
+      "status": "passed"
+    },
+    {
+      "name": "导出 JSON 字段完整且取消分享删除临时文件",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

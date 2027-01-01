@@ -1,0 +1,129 @@
+{
+  "suite": "emulator full regression",
+  "generated_at": 1798555033876,
+  "passed": 30,
+  "failed": 0,
+  "total": 30,
+  "tests": [
+    {
+      "name": "模拟器真点 ① 今日推送默认可见",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ① 键盘弹起后推送卡已收起",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ① 键盘收起后推送卡恢复",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑥ 切到今日页正常渲染",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑥ 切到资料库页正常渲染",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑥ 切回小獬页正常渲染",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ④ 今日页显示第 18 周",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ④ 今日无课诚实提示",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ④ 本周视图已渲染",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ④ 本周视图显示「本周无课」",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ② 出现学分总览/成绩明细两个标签",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ② 点成绩明细直达成绩列表",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑤ 「改用粘贴文字」入口已删除",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器真点 ⑤ 选择文件按钮在位",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器 SAF 选文件导入 sample.pdf 本机解析成功",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器导入 sample.pdf 解析出页/张数 ≥1",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器导入 sample.pdf 提炼考点 ≥1",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器导入 sample.pdf 无 FATAL/JS 报错",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器 SAF 选文件导入 sample.txt 本机解析成功",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器导入 sample.txt 解析出页/张数 ≥1",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器导入 sample.txt 提炼考点 ≥1",
+      "status": "passed"
+    },
+    {
+      "name": "模拟器导入 sample.txt 无 FATAL/JS 报错",
+      "status": "passed"
+    },
+    {
+      "name": "冷启动重启后助手仍出原文挖空题（题干来自已导入资料原文）",
+      "status": "passed"
+    },
+    {
+      "name": "答错一次提示「正确答案：…，已入错题本」且 study_wrong_book 行数 +1",
+      "status": "passed"
+    },
+    {
+      "name": "答对一次提示「答对了，掌握度 +20」且 study_knowledge.mastery 由 0 变 20",
+      "status": "passed"
+    },
+    {
+      "name": "真机挖空判分全程 FATAL 行数 = 0",
+      "status": "passed"
+    },
+    {
+      "name": "拉取 files/SQLite/campus_local.db 成功且红笔 5 表已建",
+      "status": "passed"
+    },
+    {
+      "name": "冷启动后本地库仍有 ≥2 份已导入学习资料",
+      "status": "passed"
+    },
+    {
+      "name": "本地库考点总数 ≥100（PDF 提炼考点已落盘）",
+      "status": "passed"
+    },
+    {
+      "name": "考点正文汉字占比 ≥40% 且 U+FFFD 乱码 = 0",
+      "status": "passed"
+    }
+  ]
+}

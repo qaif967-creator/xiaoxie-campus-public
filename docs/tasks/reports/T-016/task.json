@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "8 子命令 stdout 单行 JSON 与退出码映射正确",
+      "status": "passed"
+    },
+    {
+      "name": "管理令牌与模型 Key 从不打印到 stdout/stderr",
+      "status": "passed"
+    },
+    {
+      "name": "公开采集草稿脱敏与凭证一票否决",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

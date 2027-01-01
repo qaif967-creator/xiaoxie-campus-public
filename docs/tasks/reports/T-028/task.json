@@ -1,0 +1,35 @@
+{
+  "tests": [
+    {
+      "name": "填充脚本只设置输入框值并派发 input/change，不含 submit/click 且转义安全",
+      "status": "passed"
+    },
+    {
+      "name": "detectLoginSuccess 仅对已离开登录页的 njwxt 教务业务页返回 true",
+      "status": "passed"
+    },
+    {
+      "name": "parseKbResponse 解析 kbList 为紧凑课程数组，非法输入容错返回 []",
+      "status": "passed"
+    },
+    {
+      "name": "parseGradesResponse 解析 items 且非法输入返回 []",
+      "status": "passed"
+    },
+    {
+      "name": "只读抓取脚本仅含课表查询 URL 且不含写操作",
+      "status": "passed"
+    },
+    {
+      "name": "凭证捕获脚本监听提交与登录点击并只上报 jwxt_credentials",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：设置页记住密码开关与教务登录页入口/几何可见",
+      "status": "passed"
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "total": 7
+}

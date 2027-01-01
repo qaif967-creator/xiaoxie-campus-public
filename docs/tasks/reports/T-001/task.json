@@ -1,0 +1,27 @@
+{
+  "tests": [
+    {
+      "name": "云端 14 表初始化零个人学业表",
+      "status": "passed"
+    },
+    {
+      "name": "健康检查返回固定 service 字段",
+      "status": "passed"
+    },
+    {
+      "name": "启动自检拒绝模型回环地址",
+      "status": "passed"
+    },
+    {
+      "name": "云端 DDL 不含学生个人表",
+      "status": "passed"
+    },
+    {
+      "name": "云端库不引用旧本地 data/campus.db",
+      "status": "passed"
+    }
+  ],
+  "passed": 5,
+  "failed": 0,
+  "total": 5
+}

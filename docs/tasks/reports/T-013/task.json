@@ -1,0 +1,27 @@
+{
+  "tests": [
+    {
+      "name": "断网、超配额与模型故障 4 类场景全部降级本地模板",
+      "status": "passed"
+    },
+    {
+      "name": "200 组随机 UTF-8 字节切分零乱码且事件序列一致",
+      "status": "passed"
+    },
+    {
+      "name": "8 类 sse_events 解析与 4 轮工具上限正确",
+      "status": "passed"
+    },
+    {
+      "name": "7 条 PII 规则命中率 100% 且 10 位课程代码误伤率为 0",
+      "status": "passed"
+    },
+    {
+      "name": "含凭证键名输入被云端拒绝率 100%",
+      "status": "passed"
+    }
+  ],
+  "passed": 5,
+  "failed": 0,
+  "total": 5
+}

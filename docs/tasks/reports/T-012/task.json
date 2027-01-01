@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "fixture 隐私扫描 0 违规",
+      "status": "passed"
+    },
+    {
+      "name": "黄金基准 10 组 40 例与 Python 现场重算差异为 0",
+      "status": "passed"
+    },
+    {
+      "name": "TS 引擎与 Python 黄金基准深度相等且差异数为 0",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

@@ -1,0 +1,51 @@
+{
+  "tests": [
+    {
+      "name": "待办增删勾持久化到注入存储",
+      "status": "passed"
+    },
+    {
+      "name": "自然语言对话识别提醒我与待办指令",
+      "status": "passed"
+    },
+    {
+      "name": "buildProactiveBriefing 归集待办、考试与未读通知计数",
+      "status": "passed"
+    },
+    {
+      "name": "检测到验证码或滑块时只填账密、绝不自动提交",
+      "status": "passed"
+    },
+    {
+      "name": "无验证码/滑块时自动填账密并点击登录",
+      "status": "passed"
+    },
+    {
+      "name": "成绩只读脚本与快照回流摘要",
+      "status": "passed"
+    },
+    {
+      "name": "parseOpenAISseLine 识别 delta.reasoning 且不污染正文",
+      "status": "passed"
+    },
+    {
+      "name": "streamOpenAIChat 遇到 reasoning 分片触发 onReasoning 并仅拼接正文",
+      "status": "passed"
+    },
+    {
+      "name": "askAssistantStream 主模型失败时自动回退备选模型",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：三页统一顶栏像素级对齐、无日期、输入框左对齐与平衡圆角",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：小獬主动推送卡记待办、勾选与对话提醒我指令、设置页推送开关",
+      "status": "passed"
+    }
+  ],
+  "passed": 11,
+  "failed": 0,
+  "total": 11
+}

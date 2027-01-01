@@ -1,0 +1,15 @@
+{
+  "tests": [
+    {
+      "name": "applicationId 与 cn.swupl.campusagent 一致",
+      "status": "passed"
+    },
+    {
+      "name": "分发 URL 不指向 43.136.53.73",
+      "status": "passed"
+    }
+  ],
+  "passed": 2,
+  "failed": 0,
+  "total": 2
+}

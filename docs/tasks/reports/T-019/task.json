@@ -1,0 +1,27 @@
+{
+  "tests": [
+    {
+      "name": "试用模式明文例外严格等于 43.136.53.73",
+      "status": "passed"
+    },
+    {
+      "name": "正式模式明文例外为 0 个",
+      "status": "passed"
+    },
+    {
+      "name": "serverUrlPolicy 拒绝非白名单明文地址",
+      "status": "passed"
+    },
+    {
+      "name": "正式构建 iOS ATS 与 Android network_security_config 明文例外数为 0",
+      "status": "passed"
+    },
+    {
+      "name": "https 非域名地址被拒绝保存",
+      "status": "passed"
+    }
+  ],
+  "passed": 5,
+  "failed": 0,
+  "total": 5
+}

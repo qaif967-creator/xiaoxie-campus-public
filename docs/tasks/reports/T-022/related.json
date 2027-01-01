@@ -1,0 +1,203 @@
+{
+  "tests": [
+    {
+      "name": "TS 引擎与 Python 黄金基准深度相等且差异数为 0",
+      "status": "passed"
+    },
+    {
+      "name": "PRD 与任务账本全量校验输出 RESULT PASS",
+      "status": "passed"
+    },
+    {
+      "name": "所有 16 模块域与 9 工具均有真实测试覆盖",
+      "status": "passed"
+    },
+    {
+      "name": "初始路由为 assistant 且底部 3 Tab 顺序固定",
+      "status": "passed"
+    },
+    {
+      "name": "切 settings 隐藏底栏且返回后草稿保留",
+      "status": "passed"
+    },
+    {
+      "name": "确认词非「清除」时禁用且正确后个人表清零保留公开缓存",
+      "status": "passed"
+    },
+    {
+      "name": "SQLite VACUUM 后密码明文字节出现次数为 0",
+      "status": "passed"
+    },
+    {
+      "name": "导出 JSON 字段完整且取消分享删除临时文件",
+      "status": "passed"
+    },
+    {
+      "name": "新增 1 门与修改 1 门成绩识别为 1 added 与 1 updated",
+      "status": "passed"
+    },
+    {
+      "name": "未变行主键 id 保持率 100%",
+      "status": "passed"
+    },
+    {
+      "name": "RISK-03/04/05 门禁内零非预期教务请求",
+      "status": "passed"
+    },
+    {
+      "name": "本地 17 张基线表与 app/schema.sql 严格相等",
+      "status": "passed"
+    },
+    {
+      "name": "个人表全部带 student_id 外键",
+      "status": "passed"
+    },
+    {
+      "name": "BYO Key 只存 SecureStore 不进 SQLite 与云端",
+      "status": "passed"
+    },
+    {
+      "name": "探活失败保留旧配置且直连只发用户网关",
+      "status": "passed"
+    },
+    {
+      "name": "重复重排后已排通知 ID 集合完全一致",
+      "status": "passed"
+    },
+    {
+      "name": "时间窗口三临界毫秒点状态判定正确",
+      "status": "passed"
+    },
+    {
+      "name": "B 组官方页面自动 POST 数为 0",
+      "status": "passed"
+    },
+    {
+      "name": "applicationId 与 cn.swupl.campusagent 一致",
+      "status": "passed"
+    },
+    {
+      "name": "分发 URL 不指向 43.136.53.73",
+      "status": "passed"
+    },
+    {
+      "name": "桥协议字段严格限定且不读取密码输入框值",
+      "status": "passed"
+    },
+    {
+      "name": "试用模式明文例外严格等于 43.136.53.73",
+      "status": "passed"
+    },
+    {
+      "name": "正式模式明文例外为 0 个",
+      "status": "passed"
+    },
+    {
+      "name": "serverUrlPolicy 拒绝非白名单明文地址",
+      "status": "passed"
+    },
+    {
+      "name": "正式构建 iOS ATS 与 Android network_security_config 明文例外数为 0",
+      "status": "passed"
+    },
+    {
+      "name": "https 非域名地址被拒绝保存",
+      "status": "passed"
+    },
+    {
+      "name": "7 条 PII 规则命中率 100% 且 10 位课程代码误伤率为 0",
+      "status": "passed"
+    },
+    {
+      "name": "含凭证键名输入被云端拒绝率 100%",
+      "status": "passed"
+    },
+    {
+      "name": "8 个 module_key 正常表与业务空表解析正确",
+      "status": "passed"
+    },
+    {
+      "name": "同名菜单按 gnmkdm 与 path 双键定位不混淆",
+      "status": "passed"
+    },
+    {
+      "name": "密码表单与 412 挑战页精确识别",
+      "status": "passed"
+    },
+    {
+      "name": "6 类风控样本分类准确率 100%",
+      "status": "passed"
+    },
+    {
+      "name": "冷却期重启后仍生效且教务请求数为 0",
+      "status": "passed"
+    },
+    {
+      "name": "不把业务真空表误判为风控",
+      "status": "passed"
+    },
+    {
+      "name": "资料切块与考点提炼本地规则（标题/序号优先）",
+      "status": "passed"
+    },
+    {
+      "name": "规划引擎按倒计时×每日分钟×掌握度生成今日任务且一句话微调即时重排",
+      "status": "passed"
+    },
+    {
+      "name": "原文挖空出题判分：答对+20答错-30入错题本并联动重排",
+      "status": "passed"
+    },
+    {
+      "name": "study 五表 DDL 幂等建表且与 27 表基线互不干扰",
+      "status": "passed"
+    },
+    {
+      "name": "学习数据只写本地 study 表且导入/规划/判分全程零网络请求",
+      "status": "passed"
+    },
+    {
+      "name": "断网、超配额与模型故障 4 类场景全部降级本地模板",
+      "status": "passed"
+    },
+    {
+      "name": "200 组随机 UTF-8 字节切分零乱码且事件序列一致",
+      "status": "passed"
+    },
+    {
+      "name": "8 类 sse_events 解析与 4 轮工具上限正确",
+      "status": "passed"
+    },
+    {
+      "name": "首次基线按 8 模块串行且并发峰值为 1",
+      "status": "passed"
+    },
+    {
+      "name": "CAS 302 静默续期成功并限制在 RISK-10 次数内",
+      "status": "passed"
+    },
+    {
+      "name": "CAS 密码表单转 need_login 且抑制期零自动请求",
+      "status": "passed"
+    },
+    {
+      "name": "日间色板为朱砂红金公文纸且关键对比度达标",
+      "status": "passed"
+    },
+    {
+      "name": "助手回复无气泡样式与 Tab 选中红晕药丸契约",
+      "status": "passed"
+    },
+    {
+      "name": "9 个 tool_names 白名单集合与 manifest 完全相等",
+      "status": "passed"
+    },
+    {
+      "name": "只读执行器拒绝非 SELECT 语句",
+      "status": "passed"
+    }
+  ],
+  "passed": 49,
+  "failed": 0,
+  "total": 49
+}

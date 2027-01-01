@@ -1,0 +1,119 @@
+{
+  "tests": [
+    {
+      "name": "云端 14 表初始化零个人学业表",
+      "status": "passed"
+    },
+    {
+      "name": "健康检查返回固定 service 字段",
+      "status": "passed"
+    },
+    {
+      "name": "启动自检拒绝模型回环地址",
+      "status": "passed"
+    },
+    {
+      "name": "云端 DDL 不含学生个人表",
+      "status": "passed"
+    },
+    {
+      "name": "云端库不引用旧本地 data/campus.db",
+      "status": "passed"
+    },
+    {
+      "name": "正式模式有效邀请码核销与无效码 401 invite_invalid",
+      "status": "passed"
+    },
+    {
+      "name": "云端只存令牌 SHA-256 哈希与 key_hint",
+      "status": "passed"
+    },
+    {
+      "name": "内测不带邀请码自动激活签发令牌且 invite_id 为 NULL",
+      "status": "passed"
+    },
+    {
+      "name": "激活接口 IP 限流触发 rate_limited",
+      "status": "passed"
+    },
+    {
+      "name": "每设备每日 20 轮配额首次达限返回 429 quota_exceeded",
+      "status": "passed"
+    },
+    {
+      "name": "同 turn_id 工具续传不重复扣配额",
+      "status": "passed"
+    },
+    {
+      "name": "单行 stdout JSON 契约字段齐全",
+      "status": "passed"
+    },
+    {
+      "name": "运行前后 data/campus.db SHA-256 完全一致",
+      "status": "passed"
+    },
+    {
+      "name": "隔离执行 27 项旧接口检查且退出码 0",
+      "status": "passed"
+    },
+    {
+      "name": "同 seed 同消息签名确定性一致（rollback-adapters 重签依赖该性质）",
+      "status": "passed"
+    },
+    {
+      "name": "RFC 8032 三组官方测试向量签名验签",
+      "status": "passed"
+    },
+    {
+      "name": "篡改 1 字节签名必失败",
+      "status": "passed"
+    },
+    {
+      "name": "适配包哈希不符拒载",
+      "status": "passed"
+    },
+    {
+      "name": "modules_spec 白名单校验与 bundle_js 静态扫描 15 条规则",
+      "status": "passed"
+    },
+    {
+      "name": "管理员令牌与非管理员 401/403 隔离",
+      "status": "passed"
+    },
+    {
+      "name": "文档数低于 RISK-20 整包拒绝",
+      "status": "passed"
+    },
+    {
+      "name": "公开库版本号递增与 since_version 增量 diff",
+      "status": "passed"
+    },
+    {
+      "name": "SSE 首帧 meta 与 delta 顺序正确",
+      "status": "passed"
+    },
+    {
+      "name": "工具派发 tool_call 与 tool_result 控制帧中继",
+      "status": "passed"
+    },
+    {
+      "name": "turn_token HMAC 防篡改与续传不重复扣配额",
+      "status": "passed"
+    },
+    {
+      "name": "上游超时与无正文按 RISK-15 熔断降级",
+      "status": "passed"
+    },
+    {
+      "name": "日志不含对话正文与 Authorization 头",
+      "status": "passed"
+    },
+    {
+      "name": "云端二次 PII 脱敏与凭证键名一票否决",
+      "status": "passed"
+    }
+  ],
+  "passed": 28,
+  "failed": 0,
+  "total": 28
+}

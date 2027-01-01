@@ -1,0 +1,15 @@
+{
+  "tests": [
+    {
+      "name": "学习数据只写本地 study 表且导入/规划/判分全程零网络请求",
+      "status": "passed"
+    },
+    {
+      "name": "红笔闭环真渲染：导入→今日任务→挖空判分→错题本（web 真浏览器几何测量）",
+      "status": "passed"
+    }
+  ],
+  "passed": 2,
+  "failed": 0,
+  "total": 2
+}

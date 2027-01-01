@@ -1,0 +1,52 @@
+[
+  {
+    "file": "sample.pdf",
+    "notice": "已解析「sample.pdf」49 页/张 · 提炼考点 564 个",
+    "pages": 49,
+    "knowledge": 564,
+    "fatal_or_js_lines": 0,
+    "tests": [
+      {
+        "name": "模拟器 SAF 选文件导入 sample.pdf 本机解析成功",
+        "status": "passed"
+      },
+      {
+        "name": "模拟器导入 sample.pdf 解析出页/张数 ≥1",
+        "status": "passed"
+      },
+      {
+        "name": "模拟器导入 sample.pdf 提炼考点 ≥1",
+        "status": "passed"
+      },
+      {
+        "name": "模拟器导入 sample.pdf 无 FATAL/JS 报错",
+        "status": "passed"
+      }
+    ]
+  },
+  {
+    "file": "sample.txt",
+    "notice": "已解析「sample.txt」1 页/张 · 提炼考点 4 个",
+    "pages": 1,
+    "knowledge": 4,
+    "fatal_or_js_lines": 0,
+    "tests": [
+      {
+        "name": "模拟器 SAF 选文件导入 sample.txt 本机解析成功",
+        "status": "passed"
+      },
+      {
+        "name": "模拟器导入 sample.txt 解析出页/张数 ≥1",
+        "status": "passed"
+      },
+      {
+        "name": "模拟器导入 sample.txt 提炼考点 ≥1",
+        "status": "passed"
+      },
+      {
+        "name": "模拟器导入 sample.txt 无 FATAL/JS 报错",
+        "status": "passed"
+      }
+    ]
+  }
+]

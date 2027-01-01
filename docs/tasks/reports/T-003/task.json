@@ -1,0 +1,31 @@
+{
+  "tests": [
+    {
+      "name": "SSE 首帧 meta 与 delta 顺序正确",
+      "status": "passed"
+    },
+    {
+      "name": "工具派发 tool_call 与 tool_result 控制帧中继",
+      "status": "passed"
+    },
+    {
+      "name": "turn_token HMAC 防篡改与续传不重复扣配额",
+      "status": "passed"
+    },
+    {
+      "name": "上游超时与无正文按 RISK-15 熔断降级",
+      "status": "passed"
+    },
+    {
+      "name": "日志不含对话正文与 Authorization 头",
+      "status": "passed"
+    },
+    {
+      "name": "云端二次 PII 脱敏与凭证键名一票否决",
+      "status": "passed"
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "total": 6
+}

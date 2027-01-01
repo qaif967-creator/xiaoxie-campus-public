@@ -1,0 +1,115 @@
+{
+  "tests": [
+    {
+      "name": "GET / ������ҳ",
+      "status": "passed"
+    },
+    {
+      "name": "GET /static/app.js",
+      "status": "passed"
+    },
+    {
+      "name": "GET /static/app.css",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/health",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/home ��ѧ����Ϣ",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/home �ܴ���Ч",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/home ����/���տγ��ֶ���ȫ",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/home ѧҵ������Ǣ",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/schedule ��1��ɸѡ��ȷ��0 �ڣ�",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/schedule ��5��ɸѡ��ȷ��0 �ڣ�",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/schedule ��18��ɸѡ��ȷ��0 �ڣ�",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/grades �м���",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/grades δͨ���б��ֶ�����",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/progress ��ѧ����ģ����Ǣ",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/progress δ����ϸ�ɽ���",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/ddl �б�����",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/exams �ṹ��Ч",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/kb/search ��������",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/docs �ƶ��ĵ� >= 28 ��",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/services �йٷ����",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/sources ״̬��ʵ",
+      "status": "passed"
+    },
+    {
+      "name": "POST /api/ask ��ҵ����",
+      "status": "passed"
+    },
+    {
+      "name": "POST /api/ask �α�����",
+      "status": "passed"
+    },
+    {
+      "name": "POST /api/ask �������������",
+      "status": "passed"
+    },
+    {
+      "name": "POST /api/ask �޹������ܴ�",
+      "status": "passed"
+    },
+    {
+      "name": "DDL ��ǰ�޴��죬���� toggle����ʧ�ܣ�",
+      "status": "passed"
+    },
+    {
+      "name": "GET /api/export �ɵ���",
+      "status": "passed"
+    }
+  ],
+  "passed": 27,
+  "failed": 0,
+  "total": 27
+}

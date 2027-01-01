@@ -1,0 +1,512 @@
+{
+  "version": "1.0.0",
+  "prd_version": "2.5.1",
+  "baseline": {
+    "measured_at": "2026-12-28",
+    "command": "python -m unittest discover -s tests -p \"test_core.py\" -v",
+    "python_tests_passed": 29,
+    "python_tests_total": 30,
+    "exit_code": 1,
+    "note": "基线 30 条中 1 条 test_sessions_on_sunday_is_empty 仅周日通过（受保护文件不修改，登记为已知日期依赖老问题）；test_api.py 27 项只在隔离封装中跑以免污染 data/campus.db"
+  },
+  "domains": [
+    {
+      "id": "D-01",
+      "name": "云端底座与配置自检",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺云端 14 表 DDL 与启动自检测试",
+      "task_ids": [
+        "T-001"
+      ]
+    },
+    {
+      "id": "D-02",
+      "name": "云端鉴权、内测自动激活与配额",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺免邀请码激活、20 轮配额与令牌哈希测试",
+      "task_ids": [
+        "T-002"
+      ]
+    },
+    {
+      "id": "D-03",
+      "name": "云端 AI 网关与 SSE 中继",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺 SSE 8 事件、工具轮中继与上游容错测试",
+      "task_ids": [
+        "T-003"
+      ]
+    },
+    {
+      "id": "D-04",
+      "name": "云端公开知识库与适配包发布",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺增量同步、Ed25519 与适配包扫描测试",
+      "task_ids": [
+        "T-004"
+      ]
+    },
+    {
+      "id": "D-05",
+      "name": "云端 PII 防线与管理员后台",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺云端二次脱敏与管理令牌隔离测试",
+      "task_ids": [
+        "T-003",
+        "T-004"
+      ]
+    },
+    {
+      "id": "D-06",
+      "name": "旧版 Python MVP 资产与隔离测试",
+      "status": "partial",
+      "existing_tests": [
+        "tests/test_core.py",
+        "tests/test_api.py"
+      ],
+      "missing": "有旧测试但未隔离保护 data/campus.db，缺字节级恢复验证",
+      "task_ids": [
+        "T-008"
+      ]
+    },
+    {
+      "id": "D-07",
+      "name": "跨语言计算口径与夹具基准",
+      "status": "partial",
+      "existing_tests": [
+        "tests/test_core.py"
+      ],
+      "missing": "有 Python 口径测试但缺 golden fixture 与 TS 逐字段比对",
+      "task_ids": [
+        "T-012"
+      ]
+    },
+    {
+      "id": "D-08",
+      "name": "管理员 CLI 与采集发布工具链",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺 5 个 CLI 单行 JSON 契约与隐私脱敏测试",
+      "task_ids": [
+        "T-016"
+      ]
+    },
+    {
+      "id": "D-09",
+      "name": "RN 客户端工程骨架与导航",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺 3 Tab 导航单测与真浏览器几何 E2E",
+      "task_ids": [
+        "T-005",
+        "T-021",
+        "T-024",
+        "T-030",
+        "T-032",
+        "T-033"
+      ]
+    },
+    {
+      "id": "D-10",
+      "name": "手机本地 SQLite 与 Diff",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺 27 表本地库、9 工具白名单与 Diff 测试",
+      "task_ids": [
+        "T-006",
+        "T-011",
+        "T-025",
+        "T-026"
+      ]
+    },
+    {
+      "id": "D-11",
+      "name": "教务 WebView 登录与只读采集",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺 8 模块解析器与同源桥协议测试",
+      "task_ids": [
+        "T-007",
+        "T-028"
+      ]
+    },
+    {
+      "id": "D-12",
+      "name": "教务风控与遇阻熔断",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺 6 类风控分类与冷却持久化测试",
+      "task_ids": [
+        "T-009"
+      ]
+    },
+    {
+      "id": "D-13",
+      "name": "同步调度、CAS 续期与 A/B 组",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺串行基线、静默续期与 A/B 白名单测试",
+      "task_ids": [
+        "T-010",
+        "T-014"
+      ]
+    },
+    {
+      "id": "D-14",
+      "name": "本地引擎（GPA/课表/模板兜底/工具）",
+      "status": "covered",
+      "existing_tests": [
+        "client/tests/study/studyEngine.test.ts",
+        "client/tests/study/studyStore.test.ts",
+        "client/tests/analysis-golden.test.ts"
+      ],
+      "missing": "",
+      "task_ids": [
+        "T-012",
+        "T-013",
+        "T-022",
+        "T-023",
+        "T-027",
+        "T-032"
+      ]
+    },
+    {
+      "id": "D-15",
+      "name": "SSE 客户端与隐私脱敏",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺 UTF-8 字节切分解析与 7 条 PII 规则测试",
+      "task_ids": [
+        "T-013",
+        "T-005"
+      ]
+    },
+    {
+      "id": "D-16",
+      "name": "真浏览器 E2E、打包分发与验收证据",
+      "status": "gap",
+      "existing_tests": [],
+      "missing": "缺 Playwright 几何 E2E、APK 元数据与正式明文例外清零验证",
+      "task_ids": [
+        "T-017",
+        "T-018",
+        "T-019",
+        "T-023",
+        "T-031",
+        "T-032",
+        "T-033"
+      ]
+    }
+  ],
+  "requirement_coverage": {
+    "R-01": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-005"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-02": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-007"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-03": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-001",
+        "T-006"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-04": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-010"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-05": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-011"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-06": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-010"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-07": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-009"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-08": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-002"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-09": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-003",
+        "T-006"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-10": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-004"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-11": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-014"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-12": {
+      "status": "partial",
+      "automated_tests": [
+        "tests/test_core.py"
+      ],
+      "task_ids": [
+        "T-012"
+      ],
+      "note": "仅覆盖旧 Python 侧口径，新增 TS/云端侧由绑定任务补齐"
+    },
+    "R-13": {
+      "status": "partial",
+      "automated_tests": [
+        "tests/test_core.py"
+      ],
+      "task_ids": [
+        "T-003",
+        "T-013"
+      ],
+      "note": "仅覆盖旧 Python 侧口径，新增 TS/云端侧由绑定任务补齐"
+    },
+    "R-14": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-013"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-15": {
+      "status": "partial",
+      "automated_tests": [
+        "tests/test_core.py",
+        "tests/test_api.py"
+      ],
+      "task_ids": [
+        "T-008"
+      ],
+      "note": "仅覆盖旧 Python 侧口径，新增 TS/云端侧由绑定任务补齐"
+    },
+    "R-16": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-004",
+        "T-016"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-17": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-014"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-18": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-014"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-19": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-018"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-20": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-015"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-21": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-002"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-22": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-001"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-23": {
+      "status": "gap",
+      "automated_tests": [],
+      "task_ids": [
+        "T-005",
+        "T-019"
+      ],
+      "note": "冻结版新增能力待按绑定任务补齐自动化测试"
+    },
+    "R-24": {
+      "status": "partial",
+      "automated_tests": [
+        "tests/test_core.py"
+      ],
+      "task_ids": [
+        "T-017"
+      ],
+      "note": "仅覆盖旧 Python 侧口径，新增 TS/云端侧由绑定任务补齐"
+    },
+    "R-28": {
+      "status": "covered",
+      "automated_tests": [
+        "client/tests/net/byoGateway.test.ts"
+      ],
+      "task_ids": [
+        "T-020"
+      ],
+      "note": "BYO-API 手机直连核心（Key 只存 SecureStore、探活保旧、直连只发用户网关）"
+    },
+    "R-29": {
+      "status": "covered",
+      "automated_tests": [
+        "client/tests/theme/tokens.test.ts",
+        "client/tests/study/studyEngine.test.ts",
+        "client/tests/study/studyStore.test.ts",
+        "client/e2e/redpen.spec.ts"
+      ],
+      "task_ids": [
+        "T-021",
+        "T-022",
+        "T-023"
+      ],
+      "note": "1.2.0 红笔学习模式最简版已覆盖单测/浏览器 E2E/模拟器原生 SQLite 验收，待用户验收"
+    },
+    "R-30": {
+      "status": "partial",
+      "automated_tests": [
+        "client/tests/today/todayData.test.ts",
+        "client/tests/assistant/assistantBrain.test.ts",
+        "client/e2e/today-data.spec.ts"
+      ],
+      "task_ids": [
+        "T-024",
+        "T-025",
+        "T-029",
+        "T-030",
+        "T-033"
+      ],
+      "note": "T-024/T-025 已完成待验收；T-030（图标/键盘上浮回落/三页左右滑动）待做；1.6.0 顶栏/底栏系统安全区与按压/切页动画由 T-033 补齐"
+    },
+    "R-31": {
+      "status": "covered",
+      "automated_tests": [
+        "client/tests/study/fileParsers.test.ts",
+        "client/e2e/study-upload.spec.ts"
+      ],
+      "task_ids": [
+        "T-027",
+        "T-029"
+      ],
+      "note": "PDF/PPTX/DOCX/TXT/MD 本地解析与页码/幻灯片溯源；上传卡真浏览器 E2E 通过"
+    },
+    "R-32": {
+      "status": "covered",
+      "automated_tests": [
+        "client/tests/jwxt/webLoginScripts.test.ts",
+        "client/e2e/jwxt-login.spec.ts"
+      ],
+      "task_ids": [
+        "T-028",
+        "T-029"
+      ],
+      "note": "WebView 真登录入口、记住密码开关默认关、单向填充与只读抓取脚本已测；真教务账号链路待用户手动验证"
+    },
+    "R-33": {
+      "status": "partial",
+      "automated_tests": [
+        "client/tests/kb/publicKb.test.ts",
+        "client/e2e/public-paper.spec.ts"
+      ],
+      "task_ids": [
+        "T-026",
+        "T-029",
+        "T-033"
+      ],
+      "note": "29 篇/664 条文/3 通知/9 服务内置离线可搜、制度详情页可用，已真跑通过；1.6.0 搜索优先 + 7 类折叠分组与通知/服务独立折叠区块由 T-033 补齐"
+    },
+    "R-34": {
+      "status": "covered",
+      "automated_tests": [
+        "client/tests/timetable/timetable.test.ts",
+        "client/e2e/timetable.spec.ts"
+      ],
+      "task_ids": [
+        "T-031"
+      ],
+      "note": "今日仅当天课表、空教室诚实未导入与只读缓存校验全过；真实教务名单待登录后导入"
+    },
+    "R-35": {
+      "status": "partial",
+      "automated_tests": [],
+      "task_ids": [
+        "T-032",
+        "T-033"
+      ],
+      "note": "PRD 1.6.0 P0 需求，由 T-032 补齐真浏览器几何 E2E 与自动题库单测，由 T-033 补齐安全区状态栏、按压反馈与栈页过渡动画；助手首屏为纯空白聊天界面，题库界面暂缓展示，待用户后续分析后另立版本"
+    }
+  }
+}

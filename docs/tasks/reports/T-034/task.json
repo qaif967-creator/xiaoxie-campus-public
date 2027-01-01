@@ -1,0 +1,51 @@
+{
+  "tests": [
+    {
+      "name": "写入课表与考试快照后立即更新 getWeekTimetable / getExams 并通知订阅方",
+      "status": "passed"
+    },
+    {
+      "name": "启动时可从 SecureStore 恢复教务快照，清空后回退内置数据",
+      "status": "passed"
+    },
+    {
+      "name": "解析 OpenAI delta、自定义 delta、[DONE] 与非流式整包",
+      "status": "passed"
+    },
+    {
+      "name": "探活 /models 返回 404 时回退最小 chat 请求，401 返回可读中文原因",
+      "status": "passed"
+    },
+    {
+      "name": "streamOpenAIChat 逐块推送并支持 abort 停止保留已输出内容",
+      "status": "passed"
+    },
+    {
+      "name": "askAssistantStream 动态检索官方制度并喂给模型（去身份 PII）",
+      "status": "passed"
+    },
+    {
+      "name": "即使传入恒返回 true 的 canClaim，0–19px 任意微抖也绝不认领手势",
+      "status": "passed"
+    },
+    {
+      "name": "明显横向滑动且满足 canClaim 才认领，禁用/编辑态永不认领",
+      "status": "passed"
+    },
+    {
+      "name": "边界方向在 TabSwipeScreen 口径下不越界认领",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：带 4px 手指微抖点击底部三栏、顶栏胶囊、设置与资料库全部灵敏响应",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：自定义 API OpenAI 标准 SSE 真流式输出与动态本地检索",
+      "status": "passed"
+    }
+  ],
+  "passed": 11,
+  "failed": 0,
+  "total": 11
+}

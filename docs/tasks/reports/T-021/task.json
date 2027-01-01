@@ -1,0 +1,15 @@
+{
+  "tests": [
+    {
+      "name": "日间色板为朱砂红金公文纸且关键对比度达标",
+      "status": "passed"
+    },
+    {
+      "name": "助手回复无气泡样式与 Tab 选中红晕药丸契约",
+      "status": "passed"
+    }
+  ],
+  "passed": 2,
+  "failed": 0,
+  "total": 2
+}

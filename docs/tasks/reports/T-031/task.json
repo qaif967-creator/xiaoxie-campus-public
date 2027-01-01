@@ -1,0 +1,35 @@
+{
+  "tests": [
+    {
+      "name": "三教/３教/毓秀楼均解析为毓秀楼且 prefix=3；未知楼栋返回 null 且无房号",
+      "status": "passed"
+    },
+    {
+      "name": "本周课表按星期/节次返回真实 3424/3319/3120，今日页只取当天",
+      "status": "passed"
+    },
+    {
+      "name": "emptyRoomCache 导入合法行后只返回匹配 prefix 的真实房号，4101 不串楼",
+      "status": "passed"
+    },
+    {
+      "name": "未导入与查询空结果严格区分；跨周或超过 24h 标 stale",
+      "status": "passed"
+    },
+    {
+      "name": "骤降超过 80%、房号首位不匹配、未知楼名与越界节次均拒绝覆盖",
+      "status": "passed"
+    },
+    {
+      "name": "助手空教室触发词放宽且 301-305 / 3-4点 不误判为节次，文案零虚构房号",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器：今日课程表只显示当天课程，助手空教室卡片诚实提示尚未导入",
+      "status": "passed"
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "total": 7
+}

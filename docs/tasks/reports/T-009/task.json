@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "6 类风控样本分类准确率 100%",
+      "status": "passed"
+    },
+    {
+      "name": "冷却期重启后仍生效且教务请求数为 0",
+      "status": "passed"
+    },
+    {
+      "name": "不把业务真空表误判为风控",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

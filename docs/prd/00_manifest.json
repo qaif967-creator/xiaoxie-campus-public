@@ -1,0 +1,791 @@
+{
+  "version": "2.6.0",
+  "requirements": [
+    {
+      "id": "R-01",
+      "title": "默认首页为 AI 助手与三标签导航",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-01"
+      ]
+    },
+    {
+      "id": "R-02",
+      "title": "内嵌浏览器教务登录与只读 JS 采集",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-02"
+      ]
+    },
+    {
+      "id": "R-03",
+      "title": "个人数据只存手机本地、云端零个人学业落库",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-03"
+      ]
+    },
+    {
+      "id": "R-04",
+      "title": "首次登录全量基线同步",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-04"
+      ]
+    },
+    {
+      "id": "R-05",
+      "title": "多触发智能刷新、本地 Diff 变动检测（新成绩/调课自动通知）与变更报告",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-05"
+      ]
+    },
+    {
+      "id": "R-06",
+      "title": "CAS 静默续期与手动重登后同对话恢复",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-06"
+      ]
+    },
+    {
+      "id": "R-07",
+      "title": "教务遇阻与风控安全兜底",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-07"
+      ]
+    },
+    {
+      "id": "R-08",
+      "title": "云端 AI 网关 Key 托管、邀请码与配额",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-08"
+      ]
+    },
+    {
+      "id": "R-09",
+      "title": "SSE 流式对话与本地只读工具调用中继",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-09"
+      ]
+    },
+    {
+      "id": "R-10",
+      "title": "云端公共知识库托管与手机增量同步",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-10"
+      ]
+    },
+    {
+      "id": "R-11",
+      "title": "公开通知与时间窗口雷达",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-11"
+      ]
+    },
+    {
+      "id": "R-12",
+      "title": "个人学分 GPA 与毕业缺口本地计算口径一致 + 成绩与学分可视化详情页",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-12"
+      ]
+    },
+    {
+      "id": "R-13",
+      "title": "模型上下文脱敏与最小化出站",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-13"
+      ]
+    },
+    {
+      "id": "R-14",
+      "title": "离线降级与旧数据标注回答",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-14"
+      ]
+    },
+    {
+      "id": "R-15",
+      "title": "旧本地 MVP 资产复用与本地版回退",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-15"
+      ]
+    },
+    {
+      "id": "R-16",
+      "title": "管理员公开数据采集与发布后台",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-16"
+      ]
+    },
+    {
+      "id": "R-17",
+      "title": "个人只读业务状态查询扩展",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-17"
+      ]
+    },
+    {
+      "id": "R-18",
+      "title": "小獬双通道每日自动推送与轻量待办（App 内主动推送卡 + expo-notifications 定时/课前/考前/新通知/待办到期系统推送）",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-18"
+      ]
+    },
+    {
+      "id": "R-19",
+      "title": "双平台安装包构建与内测分发路径",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-19"
+      ]
+    },
+    {
+      "id": "R-20",
+      "title": "数据导出、一键清除与本地密码自动填充开关",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-20"
+      ]
+    },
+    {
+      "id": "R-21",
+      "title": "邀请码吊销、设备解绑与令牌安全存储",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-21"
+      ]
+    },
+    {
+      "id": "R-22",
+      "title": "云端 2核4G 资源预算与日志隐私保护",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-22"
+      ]
+    },
+    {
+      "id": "R-23",
+      "title": "试用期 IP 直连与正式阶段域名 HTTPS 切换",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-23"
+      ]
+    },
+    {
+      "id": "R-24",
+      "title": "全模块自动化测试矩阵与跨语言口径基准",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-24"
+      ]
+    },
+    {
+      "id": "R-25",
+      "title": "排除：代学生提交选课、抢课、申请与业务确认",
+      "priority": "OUT",
+      "books": [
+        "01"
+      ],
+      "ac_ids": []
+    },
+    {
+      "id": "R-26",
+      "title": "排除：云端代登录学生教务或持久保存个人学业凭证数据",
+      "priority": "OUT",
+      "books": [
+        "01"
+      ],
+      "ac_ids": []
+    },
+    {
+      "id": "R-27",
+      "title": "排除：iOS 系统后台 WebView 定时抓教务",
+      "priority": "OUT",
+      "books": [
+        "01"
+      ],
+      "ac_ids": []
+    },
+    {
+      "id": "R-28",
+      "title": "自带 API 网关（BYO-API）：自动预填本机 .env.local 个人 HTTPS 网关，兼容 delta.reasoning 思考态与主备模型回退，真流式对话与本地动态检索",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-28"
+      ]
+    },
+    {
+      "id": "R-29",
+      "title": "学习资料功能 2.5.0 路线 A 移除（界面、上传与刷题全量退场，聚焦校园教务与官方知识库；保留历史数据契约兼容）",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-29"
+      ]
+    },
+    {
+      "id": "R-30",
+      "title": "三页统一顶栏「小獬」（去日期去重复标题）+ 今日真实学业驾驶舱 + 双通道数据 + 小獬主动推送与对话",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-30"
+      ]
+    },
+    {
+      "id": "R-31",
+      "title": "周次过滤课表 + 全校区周一至周日空教室同步（动态真实教学楼，等待落盘再跳回）",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-31"
+      ]
+    },
+    {
+      "id": "R-32",
+      "title": "教务内嵌 WebView 真实 SSO 入口（njwxt/sso/zllogin）+ http 自动升级 https + DOM 真登录校验与退回重置 + 12 秒超时重试 + 同步后自动跳回今日页",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-32"
+      ]
+    },
+    {
+      "id": "R-33",
+      "title": "官方制度/通知/服务离线知识库 + 预计算 Int8 向量与校园同义词 BM25 混合检索（支持口语化查询与可选在线 /embeddings 双轨降级）+ 资料库顶部即时搜索",
+      "priority": "P1",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-33"
+      ]
+    },
+    {
+      "id": "R-34",
+      "title": "课表查询（今日/周课表/助手问答）与空教室按需实时查询（登录教务只读）",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "06",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-34"
+      ]
+    },
+    {
+      "id": "R-35",
+      "title": "v2.5.0 聚焦校园教务体验：首页去上传回形针与资料卡、资料库单视图去学习资料分段、顶部向量混合检索与流畅交互",
+      "priority": "P0",
+      "books": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "07"
+      ],
+      "ac_ids": [
+        "AC-35"
+      ]
+    }
+  ],
+  "enums": {
+    "platforms": [
+      "android",
+      "ios",
+      "web_pwa",
+      "cloud_admin"
+    ],
+    "task_status": [
+      "idle",
+      "queued",
+      "running",
+      "paused_risk",
+      "need_login",
+      "partial_done",
+      "success",
+      "failed",
+      "cancelled"
+    ],
+    "manual_reason": [
+      "cas_password_form",
+      "captcha_slider",
+      "risk_412",
+      "http_403_429",
+      "session_expired_no_tgt"
+    ],
+    "sse_events": [
+      "meta",
+      "delta",
+      "tool_call",
+      "tool_result",
+      "refresh_notice",
+      "auth_required",
+      "done",
+      "error"
+    ],
+    "error_codes": [
+      "invalid_params",
+      "unauthorized",
+      "invite_invalid",
+      "invite_revoked",
+      "quota_exceeded",
+      "rate_limited",
+      "need_login",
+      "risk_cooldown",
+      "jwxt_upstream",
+      "model_unavailable",
+      "payload_too_large"
+    ],
+    "tool_names": [
+      "get_timetable",
+      "get_exams",
+      "get_grades",
+      "get_credits_progress",
+      "get_graduation_check",
+      "get_ddl_list",
+      "get_jwxt_status",
+      "search_local_kb",
+      "search_cloud_kb"
+    ],
+    "data_layers": [
+      "public_cloud",
+      "public_local_cache",
+      "personal_local",
+      "session_local_only",
+      "model_context_transient"
+    ],
+    "auth_state": [
+      "anonymous",
+      "invite_pending",
+      "active",
+      "revoked"
+    ],
+    "risk_action": [
+      "abort_round",
+      "cooldown",
+      "pause_queue",
+      "need_manual_login",
+      "skip_item",
+      "fallback_template"
+    ]
+  },
+  "enum_home": {
+    "platforms": "05",
+    "task_status": "05",
+    "manual_reason": "05",
+    "sse_events": "05",
+    "error_codes": "05",
+    "tool_names": "05",
+    "data_layers": "05",
+    "auth_state": "05",
+    "risk_action": "06"
+  },
+  "forbidden_terms": [
+    "i.swupl.edu.cn/cas",
+    "PostgreSQL",
+    "Next.js",
+    "wait_human_bad"
+  ],
+  "protected_assets": {
+    "routes": [],
+    "tables": [
+      "students",
+      "sources",
+      "sync_logs",
+      "terms",
+      "courses",
+      "sessions",
+      "grades",
+      "grad_requirements",
+      "plan_courses",
+      "student_facts",
+      "exams",
+      "ddl_items",
+      "documents",
+      "doc_chunks",
+      "doc_fts",
+      "notices",
+      "campus_services"
+    ],
+    "files": [
+      "app/api.py",
+      "app/agent.py",
+      "app/analysis.py",
+      "app/kb.py",
+      "app/db.py",
+      "app/schema.sql",
+      "app/bootstrap.py",
+      "app/config.py",
+      "app/seeding.py",
+      "app/weeks.py",
+      "app/static/index.html",
+      "app/static/app.js",
+      "app/static/app.css",
+      "run.py",
+      "requirements.txt",
+      "tools/import_jwxt_raw.py",
+      "tools/fetch_jwc_docs.py",
+      "tools/session_browser.py",
+      "tools/session_cdp.py",
+      "tests/test_core.py",
+      "tests/test_api.py",
+      "docs/01-数据接入可行性报告.md",
+      "docs/02-MVP技术方案.md",
+      "docs/03-数据模型与目录.md",
+      "docs/planning/2026-12-27-gemini-agent-first模块规划.md"
+    ]
+  },
+  "planned_tables": [
+    "cloud_accounts",
+    "cloud_devices",
+    "cloud_invites",
+    "cloud_quota_usage",
+    "cloud_kb_packs",
+    "cloud_admin_audit",
+    "personal_todo_status",
+    "jwxt_module_status",
+    "sync_diff_events",
+    "local_credentials_optin",
+    "meta_kv",
+    "biz_status_items",
+    "time_windows",
+    "calendar_events",
+    "chat_conversations",
+    "chat_messages",
+    "cloud_time_windows",
+    "cloud_calendar_events",
+    "cloud_adapters",
+    "study_documents",
+    "study_knowledge",
+    "study_plan_tasks",
+    "study_quiz",
+    "study_wrong_book",
+    "empty_room_cache",
+    "building_aliases"
+  ],
+  "tech_stack": [
+    {
+      "name": "React Native",
+      "package": "react-native"
+    },
+    {
+      "name": "React",
+      "package": "react"
+    },
+    {
+      "name": "Expo",
+      "package": "expo"
+    },
+    {
+      "name": "React Native WebView",
+      "package": "react-native-webview"
+    },
+    {
+      "name": "Expo SQLite",
+      "package": "expo-sqlite"
+    },
+    {
+      "name": "Expo SecureStore",
+      "package": "expo-secure-store"
+    },
+    {
+      "name": "Expo Notifications",
+      "package": "expo-notifications"
+    },
+    {
+      "name": "Expo Crypto",
+      "package": "expo-crypto"
+    },
+    {
+      "name": "Expo Sharing",
+      "package": "expo-sharing"
+    },
+    {
+      "name": "Expo FileSystem",
+      "package": "expo-file-system"
+    },
+    {
+      "name": "Ed25519 验签",
+      "package": "@noble/ed25519"
+    },
+    {
+      "name": "SHA-512 纯 JS 实现",
+      "package": "@noble/hashes"
+    },
+    {
+      "name": "矢量图标",
+      "package": "@expo/vector-icons"
+    },
+    {
+      "name": "安全区适配",
+      "package": "react-native-safe-area-context"
+    },
+    {
+      "name": "原生屏幕栈",
+      "package": "react-native-screens"
+    },
+    {
+      "name": "手势处理",
+      "package": "react-native-gesture-handler"
+    },
+    {
+      "name": "React Navigation 核心",
+      "package": "@react-navigation/native"
+    },
+    {
+      "name": "React Web",
+      "package": "react-native-web"
+    },
+    {
+      "name": "React DOM",
+      "package": "react-dom"
+    },
+    {
+      "name": "Expo 构建参数配置",
+      "package": "expo-build-properties"
+    },
+    {
+      "name": "TypeScript",
+      "package": "typescript"
+    },
+    {
+      "name": "Vitest 单元测试",
+      "package": "vitest"
+    },
+    {
+      "name": "better-sqlite3 测试库驱动",
+      "package": "better-sqlite3"
+    },
+    {
+      "name": "React 测试渲染器",
+      "package": "react-test-renderer"
+    },
+    {
+      "name": "Playwright 端到端测试",
+      "package": "@playwright/test"
+    }
+  ]
+}

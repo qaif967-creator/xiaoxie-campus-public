@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "新增 1 门与修改 1 门成绩识别为 1 added 与 1 updated",
+      "status": "passed"
+    },
+    {
+      "name": "未变行主键 id 保持率 100%",
+      "status": "passed"
+    },
+    {
+      "name": "RISK-03/04/05 门禁内零非预期教务请求",
+      "status": "passed"
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "total": 3
+}

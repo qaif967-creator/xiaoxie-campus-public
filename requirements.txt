@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+lxml>=5.0
+playwright>=1.40   # 仅采集器（浏览器过反爬挑战）需要

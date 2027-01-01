@@ -1,0 +1,39 @@
+{
+  "tests": [
+    {
+      "name": "原 icon.png 与 adaptive-icon.png 存在、非空白且 SHA-256 与基线一致",
+      "status": "passed"
+    },
+    {
+      "name": "主三页水平左滑去下一页、右滑回上一页",
+      "status": "passed"
+    },
+    {
+      "name": "主三页首尾边界不越界",
+      "status": "passed"
+    },
+    {
+      "name": "主三页纵向滚动、斜向滑动与小幅抖动都不误触",
+      "status": "passed"
+    },
+    {
+      "name": "资料库两分段水平切换且边界不越界",
+      "status": "passed"
+    },
+    {
+      "name": "资料库纵向滚动与抖动不误切分段",
+      "status": "passed"
+    },
+    {
+      "name": "真浏览器鼠标拖拽：主三页左右滑动、资料库分段滑动、纵向滚动不误触",
+      "status": "passed"
+    },
+    {
+      "name": "键盘聚焦上浮与失焦回落：输入栏与发送钮几何稳定可见",
+      "status": "passed"
+    }
+  ],
+  "passed": 8,
+  "failed": 0,
+  "total": 8
+}

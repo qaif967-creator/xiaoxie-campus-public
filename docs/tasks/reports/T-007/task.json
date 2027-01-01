@@ -1,0 +1,23 @@
+{
+  "tests": [
+    {
+      "name": "8 个 module_key 正常表与业务空表解析正确",
+      "status": "passed"
+    },
+    {
+      "name": "同名菜单按 gnmkdm 与 path 双键定位不混淆",
+      "status": "passed"
+    },
+    {
+      "name": "密码表单与 412 挑战页精确识别",
+      "status": "passed"
+    },
+    {
+      "name": "桥协议字段严格限定且不读取密码输入框值",
+      "status": "passed"
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+}
